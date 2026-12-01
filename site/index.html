@@ -1,0 +1,214 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alexander Menshikov QA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Layout: mission dossier. One sky behind the header (day: twin suns, night: stars), one blue taken from the stand; cards only for things you can open. */
+:root{
+  --bg:#eef3fa; --surface:#ffffff; --sunk:#e6edf6; --line:#d3dde9;
+  --fg:#16202c; --muted:#56667a; --accent:#1d5fbf; --accent-ink:#ffffff;
+  --hero-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22720%22%20height%3D%22460%22%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2264%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2236%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2256%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M300%20330%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22/%3E%3Cpath%20d%3D%22M380%20350%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22%20opacity%3D%22.6%22/%3E%3C/svg%3E"); --hero-size:720px 460px; --hero-repeat:no-repeat; --hero-pos:right 0 top 0;
+  --orbit:#bccce3; --planet:#dbe5f2;
+  --pass:#1f7a45; --pass-bg:#e3f3ea; --fail:#b42318; --fail-bg:#fbe7e5; --skip:#5f6b78; --skip-bg:#eceff3;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#9aa5b1;
+  --display:"Chakra Petch",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#070d1a; --surface:#101a2a; --sunk:#0c1524; --line:#22324a;
+  --fg:#e4eaf1; --muted:#90a2b8; --accent:#7cc4ff; --accent-ink:#08131f;
+  --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
+  --orbit:#2b3d55; --planet:#1b2a3d;
+  --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#070d1a; --surface:#101a2a; --sunk:#0c1524; --line:#22324a;
+  --fg:#e4eaf1; --muted:#90a2b8; --accent:#7cc4ff; --accent-ink:#08131f;
+  --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
+  --orbit:#2b3d55; --planet:#1b2a3d;
+  --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
+div.sky{min-height:100vh;background-color:var(--bg);background-image:linear-gradient(to bottom,transparent 0,transparent 240px,var(--bg) 470px),var(--hero-art);background-size:100% 100%,var(--hero-size);background-repeat:no-repeat,var(--hero-repeat);background-position:0 0,var(--hero-pos)}
+.casehead{position:relative}
+.casehead svg.orbits{position:absolute;right:0;top:-10px;width:300px;height:180px;pointer-events:none}
+.casehead svg.orbits ellipse{fill:none;stroke:var(--orbit)}
+@media (max-width:820px){.casehead svg.orbits{display:none}}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mock{font:13px/1.4 var(--mono);color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:8px 12px;margin-bottom:28px}
+.crumbs{font:13px var(--mono);color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.crumbs a{color:var(--muted)}
+.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:600;letter-spacing:.01em}
+h2{font-size:24px;font-weight:600;margin-bottom:16px}
+h3{font-size:18px;font-weight:600}
+.lead{font-size:18px;color:var(--muted);max-width:62ch;margin:12px 0 0}
+section{margin-top:52px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stat{display:flex;align-items:baseline;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.stat b{font:600 22px var(--display);font-variant-numeric:tabular-nums}
+.stat span{font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.foot{margin-top:64px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;font-style:italic}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-bottom:8px}
+.hero .lead{max-width:66ch}
+.kv{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--muted)}
+.kv a{font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.card{position:relative;display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;color:inherit;text-decoration:none;min-width:0;transition:border-color .15s,transform .15s}
+a.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card .tag{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .nums{display:flex;gap:16px;flex-wrap:wrap;margin-top:auto;padding-top:8px;font:13px var(--mono);color:var(--muted)}
+.card .nums b{font:600 18px var(--display);color:var(--fg);margin-right:4px;font-variant-numeric:tabular-nums}
+.card.soon{opacity:.62}
+.card .go{font:600 13px var(--body);color:var(--accent)}
+.feature{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.feature ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}
+.feature li{margin-top:6px}
+.feature .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;font:600 14px var(--body);border-radius:8px;padding:9px 16px;text-decoration:none;border:1px solid var(--line);color:var(--fg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.panel{background:var(--sunk);border-radius:10px;padding:18px;display:grid;gap:12px;align-content:start;align-self:start}
+.panel div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;font-size:14px;color:var(--muted)}
+.panel div:last-child{border:0;padding:0}
+.panel b{font:600 20px var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.vault{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:22px;margin-top:44px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 22px;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.vault:hover{border-color:var(--accent);transform:translateY(-2px)}
+.vault .vk{display:grid;gap:4px;min-width:150px}
+.vault .vk b{font:600 40px/1 var(--display);font-variant-numeric:tabular-nums}
+.vault .vk span:last-child{font-size:13px;color:var(--muted);max-width:18ch;line-height:1.35}
+.vault .vm{display:grid;gap:4px;min-width:0}
+.vault .vh{font:600 20px var(--display);color:var(--fg)}
+.vault .vt{color:var(--muted);font-size:15px;line-height:1.7}
+.vault .vt span{white-space:nowrap}
+.vault .go{font:600 italic 14px var(--body);color:var(--accent);white-space:nowrap}
+.vault .go u{text-underline-offset:3px}
+@media (max-width:760px){.feature{grid-template-columns:minmax(0,1fr)} .vault{grid-template-columns:minmax(0,1fr);gap:12px}}
+@media (prefers-reduced-motion:reduce){.card,.vault{transition:none} a.card:hover,.vault:hover{transform:none}}
+.vaultb{margin-top:48px}
+.vbh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:16px}
+.vbh h2{margin:6px 0 0}
+.vcount{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;line-height:1.3}
+.vcount b{font:600 34px/1 var(--display);color:var(--fg);font-variant-numeric:tabular-nums}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vth{display:block;width:100%;padding:0;text-align:left;cursor:zoom-in;font:inherit;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.vth:hover{border-color:var(--accent);transform:translateY(-2px)}
+.vth:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.vth img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--sunk)}
+.vth span{display:grid;gap:2px;padding:10px 14px 12px}
+.vth b{font:600 15px var(--body)} .vth small{font:12px var(--mono);color:var(--muted)}
+.vmore{display:block;width:max-content;margin:18px auto 0;padding:12px 28px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font:500 14px var(--body);color:var(--accent);text-decoration:none;transition:border-color .15s}
+.vmore:hover{border-color:var(--accent)}
+@media (max-width:760px){.vgrid{grid-template-columns:minmax(0,1fr)} .vbh{flex-direction:column;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.vth{transition:none} .vth:hover{transform:none}}
+dialog.lb{border:0;padding:0;background:transparent;max-width:min(1400px,96vw);max-height:96vh;color:#e4eaf1}
+dialog.lb::backdrop{background:rgba(4,8,16,.88)}
+dialog.lb img{display:block;max-width:100%;max-height:calc(96vh - 64px);margin:0 auto;border-radius:6px}
+.lbbar{display:flex;align-items:center;gap:10px;margin-top:10px;font:14px var(--body)}
+.lbbar .t{flex:1;min-width:0} .lbbar .t b{font-family:var(--display);font-size:17px} .lbbar .t span{color:#90a2b8;margin-left:8px;font:13px var(--mono)}
+.lbbar button{font:600 14px var(--body);color:#e4eaf1;background:#16233a;border:1px solid #2b3d55;border-radius:8px;padding:7px 14px;cursor:pointer}
+.lbbar button:hover{border-color:#7cc4ff}
+.about-me .am{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:32px;align-items:start}
+.am-photo{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.am-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.am h3{font-size:17px;margin:0 0 8px}
+.am p{margin:0 0 10px;font-size:15.5px;line-height:1.65}
+.edu ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:16px;color:var(--muted)}
+.edu b{color:var(--fg);font-weight:600}
+@media (max-width:820px){.about-me .am{grid-template-columns:minmax(0,1fr)}.am-photo{max-width:260px}.am-cols{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<style>img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<div class="sky"><div class="wrap">
+<header class="hero">
+  <div class="eyebrow">QA portfolio</div>
+  <h1>Alexander Menshikov</h1>
+  <p class="lead">Senior QA Engineer with 10+ years in game QA, functional and localization. This site shows how I work: a test stand I designed, the automated tests I wrote for it, and the manual test documentation behind it.</p>
+  <div class="kv"><a href="mailto:menshikovwork@gmail.com">menshikovwork@gmail.com</a><a href="https://www.linkedin.com/in/alexandermenshikov/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/alex-menshikov-qa" target="_blank" rel="noopener">GitHub profile</a><a href="https://www.mobygames.com/person/311678/alexander-menshikov/credits/" target="_blank" rel="noopener">MobyGames profile</a><span>Novi Sad, Serbia</span></div>
+</header>
+
+<section aria-labelledby="h-stand"><h2 id="h-stand">The test stand</h2>
+<div class="feature">
+  <div>
+    <div class="eyebrow">Automation · 2026</div>
+    <h3 style="font-size:24px;margin-top:8px">Space Shuttle Inc</h3>
+    <p style="color:var(--muted);margin:10px 0 0">A shuttle-rental web app with a REST API and a PostgreSQL database, made to be tested. I designed it from my own test documentation; Claude Code built it; the tests are mine.</p>
+    <ul>
+      <li>UI tests with pytest and Selenium, Page Object</li>
+      <li>API tests with Requests</li>
+      <li>GitHub Actions on every push, public Allure report</li>
+    </ul>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/alex-menshikov-qa/space-shuttle-qa-stand" target="_blank" rel="noopener">Repository</a>
+      <a class="btn" href="https://alex-menshikov-qa.github.io/space-shuttle-qa-stand/" target="_blank" rel="noopener">Latest test report</a>
+    </div>
+  </div>
+  <div class="panel">
+    <div>Automated tests<b>50</b></div>
+    <div>UI · API<b>29 · 21</b></div>
+    <div>Seeded defects<b>48</b></div>
+    <div>Bug reports reproduced<b>78 of 98</b></div>
+  </div>
+</div></section>
+
+<section aria-labelledby="h-manual"><h2 id="h-manual">Manual testing</h2>
+<p style="color:var(--muted);margin:-6px 0 18px;max-width:66ch">The documentation the stand was built from: one product, five ways of testing it, 98 bug reports.</p>
+<div class="grid"><a class="card" href="mind-map.html"><span class="tag">Space Shuttle Inc</span><h3>Mind Map</h3><p>Requirements analysis of the order form: interface and logic broken down to checkable statements.</p><div class="nums"><span><b>175</b>nodes</span><span><b>19</b>bugs</span></div><span class="go">Open case →</span></a><a class="card" href="field-validation.html"><span class="tag">Space Shuttle Inc</span><h3>Field Validation</h3><p>Equivalence classes and boundary values for all nine fields of the order form.</p><div class="nums"><span><b>86</b>checks</span><span><b>11</b>bugs</span></div><span class="go">Open case →</span></a><a class="card" href="check-list-web.html"><span class="tag">Space Shuttle Inc</span><h3>Check List Web</h3><p>The order-tracking flow, run in two browsers at two resolutions.</p><div class="nums"><span><b>115</b>checks</span><span><b>27</b>bugs</span></div><span class="go">Open case →</span></a><a class="card" href="check-list-api.html"><span class="tag">Space Shuttle Inc</span><h3>Check List API</h3><p>Autopilot accounts and order lookup, checked against the docs and the database with SQL.</p><div class="nums"><span><b>64</b>checks</span><span><b>34</b>bugs</span></div><span class="go">Open case →</span></a><a class="card" href="test-cases-mobile.html"><span class="tag">Space Shuttle Inc</span><h3>Test Cases Mobile</h3><p>Push notifications and the offline pop-up in the autopilot's Android app.</p><div class="nums"><span><b>20</b>cases</span><span><b>7</b>bugs</span></div><span class="go">Open case →</span></a>
+<a class="card" href="bug-reports.html"><span class="tag">All cases</span><h3>Bug reports</h3><p>Every bug found in these cases, with steps, environments and screenshots from the stand.</p><div class="nums"><span><b>98</b>reports</span></div><span class="go">Open reports →</span></a>
+</div></section>
+
+<section aria-labelledby="h-games"><h2 id="h-games">Game testing</h2>
+<p style="color:var(--muted);margin:-6px 0 18px;max-width:66ch">Bugs from a released game, and the guide and checklists I wrote for testers.</p>
+<div class="grid"><a class="card" href="poker-bugs.html"><span class="tag">Poker game · PC · 2023</span><h3>Poker Game Bug Reports</h3><p>A tutorial blocker, shop prices that do not match, a filter that does not filter, with screenshots and screencasts.</p><div class="nums"><span><b>23</b>reports</span><span><b>7</b>screencasts</span></div><span class="go">Open reports →</span></a><a class="card" href="player-bugs.html"><span class="tag">Released games · as a player</span><h3>Bugs I Found as a Player</h3><p>Bugs I ran into in released games while playing for fun, recorded on the spot and written up as reports.</p><div class="nums"><span><b>5</b>reports</span><span><b>7</b>screencasts</span></div><span class="go">Open reports →</span></a><a class="card" href="genre-guide.html"><span class="tag">Guide · 2023</span><h3>Genre-Specific Checklists Guide</h3><p>How to write a checklist that walks language testers through a game: what to look for in seven genres and where the text hides.</p><div class="nums"><span><b>7</b>genres</span><span><b>269</b>screenshots</span></div><span class="go">Open guide →</span></a><a class="card" href="lqa-checklists.html"><span class="tag">Checklists · 2023</span><h3>LQA Checklists</h3><p>Step-by-step checklists for four games, with the cheats that save time and a screenshot for every step.</p><div class="nums"><span><b>4</b>games</span><span><b>55</b>items</span></div><span class="go">Open checklists →</span></a>
+</div></section>
+
+<section class="about-me" aria-labelledby="h-about">
+  <h2 id="h-about">About me</h2>
+  <div class="am">
+    <img class="am-photo" src="img/about.jpg" alt="Alexander Menshikov" width="560" height="840" loading="lazy">
+    <div class="am-text">
+      <div class="am-cols">
+        <div><h3>Who I am</h3>
+          <p>I’ve loved games since I was eight, and they’re still a big part of my life. Away from games, I sing. I like helping people, whether that means explaining something or just being there. And I love languages: each one is a way into another culture.</p>
+          <p>So, in short, I’m a bug hunter who loves games, music, people and languages. Nice to e-meet you!</p></div>
+        <div><h3>What I care about</h3>
+          <p>I believe kindness and support make a difference, at work as much as anywhere. I like sharing what I know and helping people when they get stuck.</p>
+          <p>I think everyone deserves to be treated with respect, whoever they are.</p>
+          <p>And I like learning. Every year I try to get a little better at what I do.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vaultb" aria-labelledby="h-vault">
+  <div class="vbh"><div><h2 id="h-vault">Look, I’m on TV!</h2></div>
+  <div class="vcount"><b>16</b><span>games with my name<br>in the credits</span></div></div>
+  <div class="vgrid"><button type="button" class="vth" aria-label="Open Credits of World of Warcraft with my name full size"><img src="img/vault/wow.jpg" alt="Credits of World of Warcraft with my name" loading="lazy"><span><b>World of Warcraft</b><small>Blizzard Entertainment</small></span></button><button type="button" class="vth" aria-label="Open Credits of Overwatch with my name full size"><img src="img/vault/overwatch.jpg" alt="Credits of Overwatch with my name" loading="lazy"><span><b>Overwatch</b><small>Blizzard Entertainment</small></span></button><button type="button" class="vth" aria-label="Open Credits of Dispatch with my name full size"><img src="img/vault/dispatch.jpg" alt="Credits of Dispatch with my name" loading="lazy"><span><b>Dispatch</b><small>AdHoc Studio</small></span></button></div>
+  <a class="vmore" href="vault.html">And there’s more! 👀</a>
+</section>
+
+<section class="edu" aria-labelledby="h-edu">
+  <h2 id="h-edu">Education</h2>
+  <ul>
+        <li><b>Yandex Practicum</b>, 2024 · QA Automation Engineer (Python)</li>
+        <li><b>Yandex School of Data Analysis</b>, 2022 · QA Engineer</li>
+        <li><b>Kuzbass Regional Pedagogical Institute</b>, 2008 · Major in teaching foreign languages</li></ul>
+</section>
+
+<p class="foot">Space Shuttle Inc is a fictional product I built my QA portfolio around.</p>
+</div></div>
+<dialog class="lb" id="lb" aria-label="Credits screenshot"><img alt=""><div class="lbbar"><div class="t"><b></b><span></span></div><button type="button" data-d="-1" aria-label="Previous">←</button><button type="button" data-d="1" aria-label="Next">→</button><button type="button" data-x aria-label="Close">Close</button></div></dialog>
+<script>
+(function(){
+  var th=[].slice.call(document.querySelectorAll('.vth')), lb=document.getElementById('lb'), img=lb.querySelector('img'), cur=0;
+  function show(i){cur=(i+th.length)%th.length; var t=th[cur], im=t.querySelector('img'); img.src=im.src; img.alt=im.alt; lb.querySelector('.t b').textContent=t.querySelector('b').textContent; lb.querySelector('.t span').textContent=t.querySelector('small').textContent; if(!lb.open) lb.showModal();}
+  th.forEach(function(t,i){t.addEventListener('click',function(){show(i)})});
+  lb.addEventListener('click',function(e){var b=e.target.closest('button'); if(e.target===lb||(b&&b.hasAttribute('data-x'))) lb.close(); else if(b) show(cur+ +b.dataset.d);});
+  document.addEventListener('keydown',function(e){if(!lb.open) return; if(e.key==='ArrowRight') show(cur+1); if(e.key==='ArrowLeft') show(cur-1);});
+})();
+</script>
+</body></html>

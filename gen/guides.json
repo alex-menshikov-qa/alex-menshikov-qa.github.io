@@ -1,0 +1,4138 @@
+{
+ "genre": [
+  {
+   "title": "General",
+   "id": "general",
+   "intro": [],
+   "zones": [
+    {
+     "zone": "Pre-check",
+     "text": "1. Before starting to write a checklist, it's worth finding out if cheats will be available in the game and what they are, and then create the checklist based on this information.\n2. It's also important to clarify the genre of the game to have a general idea of how it may look.\n3. The aforementioned and other useful information can be (should be) obtained from the game's Pre-Testing Analysis (PTA) file, if it has been filled out.\n4. It would be very helpful to search for game walkthroughs online or inquire with the client if they have any form of walkthrough available.",
+     "extra": [],
+     "strip": null
+    },
+    {
+     "zone": "Build Launch",
+     "text": "First and foremost, it's important to ensure that the build runs smoothly without any issues. If there are any problems with the launch, they should be reported to the manager. If specific steps are required to launch the build, they should be documented in the checklist.\n\nRegarding language changes, it's best to confirm beforehand or test to see when and how the language can be changed in the game. It's crucial to include this information at the beginning of the checklist. In some cases, the game may launch in the language of the device, followed by a long tutorial before the language can be changed. If the language of the tester's device does not match the language of the test, it may be difficult or impossible to save progress, making it impossible to test the tutorial.\n\nIf the language can only be changed within the game, and progress reset is possible (and the game launches in the chosen language after resetting progress), it's a good idea to ask the testers to reset their progress after changing the language.",
+     "extra": [],
+     "strip": null
+    },
+    {
+     "zone": "General Provisions",
+     "text": "1. At the beginning of the checklist, it's best to request testers to capture any changing text on loading screens if the game has them.\n2. If the game includes tooltips or buttons with icons like \"i\", \"?\", or similar, which open windows with information when clicked, it's important to mention them in the checklist.\n3. Pay attention to the sequence of actions. Try to outline the steps in a way that allows testers to check as much written content as possible as quickly as possible.\n4. Strive to optimize the playthrough so that the player doesn't have to perform unnecessary steps, such as revisiting the same location multiple times if it can be checked in a single visit.\n5. If there are functional cheats that can shorten or expedite the playthrough, be sure to include them in the checklist.\n6. The basic instinct should be to interact with everything clickable and search for text wherever there is suspicion of it. The steps in the checklist do not replace the need to verify everything; they simply help to navigate more easily.\n7. There are mechanics (or windows) that appear in many games. They are described in the \"Common Windows/Mechanics\" tab (the list may be supplemented).",
+     "extra": [],
+     "strip": null
+    }
+   ]
+  },
+  {
+   "title": "Common WindowsMechanics",
+   "id": "common-windowsmechanics",
+   "intro": [
+    {
+     "text": "This is a collection of mechanics that are found in many genres and yet are similar for the most part.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Loading Screens",
+     "text": "Typically, they contain a small amount of text so that the player has time to read it. Because these screens sometimes tend to disappear quickly, it makes sense to take a screenshot first and then read the text on the screenshot.\n\nThey appear when the game is loaded at the start and as the game progresses.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-01.jpg"
+     }
+    },
+    {
+     "zone": "HOG",
+     "text": "Generally, this is a game mechanic that is found in games of various genres (mostly casual).\n\nThe most common errors that occur with this mechanic are the mismatch between the appearance of the item and its name and not fitting in when the item name is too long, resulting in it being either truncated or extending beyond the designated area, or scaling too much, making the text difficult to read.\n\nSpecial attention should be paid to the discrepancy between the item and its name because if the non-fit is visible immediately, the incorrect name is easier to miss.\n\nHidden object games (HO games) are particularly common in Match 3 games and quests (as one of the mini-games).",
+     "extra": [],
+     "strip": {
+      "h": 1704,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-02.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "At the start of the game or when the tutorial is over, the first thing to do is to go to settings.\n\n1. Here, everything that can be clicked should be clicked, and moments when the switch affects the text should be recorded in the checklist. (However, clicking buttons like \"Privacy Agreement\" redirects to a website with the agreement, and it doesn't need to be tested.)\n\n2. It's also worth checking for the presence of pop-up tips, and if they exist, it's also worth noting this in the checklist.\n\n3. Sometimes, when opening the settings window or a certain tab in the settings for the first time, hint messages may appear. And on subsequent visits, they may no longer be there, so you should remain vigilant and if such windows exist in the game, also pay attention to them.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-03.jpg"
+     }
+    },
+    {
+     "zone": "Tutorials",
+     "text": "The starting tutorials are usually linear, and they are difficult to skip because often the game does not allow the player to perform any actions outside the tutorial program or continue the story until the tutorial is completed. So here, we simply check the tutorial text and other things that can be reached as the tutorial progresses.\n\nWith later tutorials, it is more difficult because they can appear briefly, and the tutorial text can be skipped by an accidental click. If this happens in the game, it is worth warning the tester about it.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-04.jpg"
+     }
+    },
+    {
+     "zone": "Technical System Messages",
+     "text": "The appearance of these messages can be caused by various reasons, such as loss of connection to the server, a game update, an error in the game (crash) and so on. If one of these windows has been noticed as the game progresses and it is possible to reproduce the steps to get this window, it is worth describing them in the checklist. Or at least note that there are such windows in the game, so that testers are ready to catch them on occasion.\n\nYou can also ask the developer if they have a cheat that would allow testing these windows all at once.",
+     "extra": [],
+     "strip": {
+      "h": 2697,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 1798,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-05.jpg"
+     }
+    },
+    {
+     "zone": "Marketing",
+     "text": "Marketing windows are often found in casual games. Usually, you can buy regular and special in-game currency, premium access, additional game bonuses, and similar items here.\n\nIt would be helpful if the game had an emulation of a purchase, as this would allow you to get additional text such as text in a purchase confirmation window or text at the location of the purchased item.\n\nThe cost of items for purchase is often not displayed, and this may be a feature of the build. If the cost is not loaded, it is worth clarifying with the client if it is a bug or a feature, and documenting the answer in the checklist.",
+     "extra": [],
+     "strip": {
+      "h": 1798,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-06.jpg"
+     }
+    },
+    {
+     "zone": "Start Screen",
+     "text": "On the initial start screen itself, there is usually not much text, but it can be used in the checklist as a starting point for checking settings windows, changing languages, saving/loading, and other windows that can be accessed before the start of the game.",
+     "extra": [],
+     "strip": {
+      "h": 1574,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-07.jpg"
+     }
+    },
+    {
+     "zone": "Privacy Policy",
+     "text": "It often appears during the first game launch and doesn't appear in subsequent launches. If it is present, this should be highlighted in the checklist to ensure testers are prepared and that they don't accidentally miss this window, for example, by clicking too quickly.",
+     "extra": [],
+     "strip": {
+      "h": 899,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-08.jpg"
+     }
+    },
+    {
+     "zone": "Credits",
+     "text": "Credits can be accessed either from the main menu or shown at the end of the game (if it has a story). The credits should be tested and their location in the game should be documented in the checklist (if they exist).\n\nNames of participants and company/technology names in the credits are often not translated, but the rest of the text should typically be translated.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-09.jpg"
+     }
+    },
+    {
+     "zone": "Achievements",
+     "text": "Usually, achievements can be accessed from the main menu.\nIn some games, the description of the achievement changes after it has been obtained, so this should be noted in the checklist. Special attention should be paid to consistency in wording and punctuation.\nIt should not be the case that one achievement asks to \"Find 20 fish\" while another says \"Locate 50 fish\".",
+     "extra": [],
+     "strip": {
+      "h": 1574,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-10.jpg"
+     }
+    },
+    {
+     "zone": "Multi-Window Scenarios",
+     "text": "In some games (such as Asian \"idle games\" like Omnistone Heroes or MMORPGs like Perfect World), there may be many identical windows that differ in content but are identical in terms of testing. Writing detailed steps for each window would be too time-consuming, but it would be useful to describe in detail the testing of the first two or three windows: for example, where to click or hover the cursor to get a text prompt or a pop-up window, describe all nested windows. Then only list the main windows, focusing attention only if it is necessary to extract text in a way that has not been described before. And don't forget to indicate somewhere (for example, in the \"Important notes\" section in the very first line of the checklist) that these windows should be tested in as much detail as those described earlier.",
+     "extra": [
+      "It would be a good idea to create a checklist - a list of windows that need to be checked so that testers don't miss anything. Also, it's important to create a sequence of steps for checking so that testers don't get lost or check the same window multiple times if it can be accessed from different points in the game.\n\nIt also makes sense to group windows into blocks. For example, if there are several tabs or locations in the game, each containing several similar windows, you can list that tab as a step in the checklist and enumerate all similar windows in that location. Windows that differ in terms of testing are better described as a separate step in the checklist. For example, if checking text (windows, hints, items) is sufficient in windows such as a blacksmith or a shop, but checking the chat requires more actions, it's better to describe it separately."
+     ],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-11.jpg"
+     }
+    },
+    {
+     "zone": "Clans",
+     "text": "Clan mechanics are often found in online games and can be quite complex in terms of testing description, especially if testers can freely create their own guilds or join existing ones. In this case, the checklist should sequentially describe all the steps that need to be taken to check all available functionality. For example, trying to join a guild when the level is insufficient, creating a guild, renaming it, inviting a member, leaving a guild, deleting it, requesting access to a guild, and so on. Ideally, it would be good to optimize the steps so that the tester needs to make as few unnecessary movements as possible to perform the checks.",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 970
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-12.jpg"
+     }
+    },
+    {
+     "zone": "Clans\n(multiple players)",
+     "text": "Also, depending on the customer's requirements, it may require one or several players to check clans. In case several testers are needed to check clan mechanics, their work will need to be coordinated in the checklist - for example, if only one language is being checked in the game:\n\n1. Tester 1 creates a clan (and checks all related windows).\n2. Tester 2 requests access to the clan (and checks all related windows).\n3. Tester 1 checks the application message and approves the request of Tester 2.\n4. Tester 2 checks the message about the approved request and the message in the chat about joining the clan.\n5. Tester 1 promotes the rank of Tester 2 and checks the text of the clan member's rank increase.\n\nAnd so on until all available and multiple player mechanics are checked.\nIt is also very important to think through the sequence of actions and which player is looking at which text to avoid checking the same text multiple times.\n\nIf the game is being checked in multiple languages, native speakers of different languages can combine their efforts for testing and plan the steps accordingly, taking into account that each tester will need to receive all the strings.",
+     "extra": [],
+     "strip": {
+      "h": 8192,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 970
+       }
+      ],
+      "file": "img/guide/02-common-windowsmechanics-13.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "RPG",
+   "id": "rpg",
+   "intro": [
+    {
+     "text": "The main distinctive feature of classic RPGs is the abundance of text. Text can be found everywhere in the game - when creating characters, hovering/clicking on any object or interface element, in dialogs, cutscenes, and so on. Additionally, there may be a button in the item description window, for example, which leads to another additional window with information.\n\nIt is also useful to consider when creating a checklist that the text (story, for example) in the game may vary depending on the player's actions, character race, and other factors.\n\nBelow is the game Baldur's Gate II as a good example of a game with a maximum amount of text. There are very few such games now - most games have much less text, but by looking at classic D&D RPGs, you can see where text can appear in games in general.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Intro",
+     "text": "Intro screens or cutscenes can appear when the game is launched (sometimes only the first time, sometimes every time). Sometimes they appear at the very beginning, after the first loading screens, and sometimes before one of the starting menus or at the beginning of a new game/chapter. In general, it is worth being attentive and waiting for them, navigating through the menus to a new game so as not to accidentally skip it with a misclick.\nAlso, intro cutscenes can appear after a long period of inactivity in the starting menu or in the game. It doesn't make sense to specifically catch these scenes, but it is worth clarifying with the client if they exist in the game and if there is any text in them.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-01.jpg"
+     }
+    },
+    {
+     "zone": "Start Menu",
+     "text": "There may be several starting menus.\nTaking BG II as an example, the first menu selects the part of the game (after selection, the intro mentioned above appears), the second - network/single player game, and the third is dedicated solely to the settings of a single player game.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-02.jpg"
+     }
+    },
+    {
+     "zone": "Credits",
+     "text": "In this window, there are usually no additional windows or tooltips. You can simply relax and view the list of people who have made it possible for us to have something to read for a long time to come.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-03.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "When checking the settings, it's important not only to go through all the menus and submenus, but also to click on each option/text string in every window (or hover over it) to check if there is a description, and then mark it in the checklist.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-04.jpg"
+     }
+    },
+    {
+     "zone": "Online\nGameplay",
+     "text": "Similarly to the settings, it's worth clicking on or hovering over each option or menu in search of additional text.\nIf the tester is checking this window alone, they can try creating their own game, joining someone else's game from the provided list or through a direct connection, as well as trying any other options that the game offers (which should be clarified when creating the checklist and listed).\nIf it's possible to simulate a network game or create it with the help of another tester, the necessary steps should be outlined for both.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-05.jpg"
+     }
+    },
+    {
+     "zone": "Character Creation",
+     "text": "In this menu, you can get stuck for a very long time.\nThe main task here is to outline a sequence of actions that will allow the tester to check the maximum amount of text possible.\nUsing the example of BG II:\n- Character gender.\nSpecifically in this game, it doesn't affect anything - all races, classes, etc. are available to both genders. So it will be enough to check the description for both genders, choose one gender and proceed (don't forget to check the \"Custom Portrait\" window) through the stages of character creation. In other games, character gender may affect something, and this should be noted in the checklist.\n- Race.\nAt the character creation stage, it affects which class the character can choose. Therefore, to check the descriptions of all classes, multiclasses, and subclasses, you will need to first change the race.\n- Class.\nIt is better to check the classes in the following way:\n1. In the \"Race\" window, select the race at the top of the list.\n2. Go to the class selection.\n3. Review the class descriptions.\n4. Select the top class in the list.\n5. Confirm the selection.\n6. If the subclass selection appears, select the top subclass in the list. If not, then:\n7. Return to the starting class selection window, select the next class.\n8. Repeat steps 5-7 until all classes for this race have been checked.\n9. Return to the race selection window, select the next race on the list.\n10. Check the classes/subclasses/multiclasses that were not available for the previous race.\n- And so on, until all the text in all character creation windows is covered. The main thing is to give the tester an understanding of how to proceed to cover everything.\nIt is also worth paying special attention to windows that are easy to forget to check. For example, the character import window, which can be called up at any stage of character creation, as well as the biography and group creation windows, which become available at the last stage of creation.\nIt is also necessary to note and write down useful moments that will help speed up testing. For example, in BG II, all classes and subclasses are available to the human race (but multiclasses are not available) - so all classes can be checked with a human, and then only multiclasses can be checked with other races. And the \"fighter\" class (subclass \"fighter\") has access to all types of worldview and all types of weapons, so they don't need to be checked for other classes.",
+     "extra": [],
+     "strip": {
+      "h": 6075,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 4050,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 4725,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 5400,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-06.jpg"
+     }
+    },
+    {
+     "zone": "Difficulty",
+     "text": "There is only one window here, without any surprises. The main thing is not to forget to check it.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-07.jpg"
+     }
+    },
+    {
+     "zone": "Game:\nMain Interface",
+     "text": "In the game window, when you hover over any clickable button, a tooltip text is displayed. It is important to remember that sometimes when you press a button (for example, with abilities or spells), it may reveal a plethora of other buttons.\nIf you press the button with a question mark and then click on interface buttons, the description of these buttons will appear in the dialog box. Don't forget to check them all.\nWhen you press the Tab button, the names of the characters appear above their heads, and you should not forget to pay attention to them as well.",
+     "extra": [],
+     "strip": {
+      "h": 4050,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-08.jpg"
+     }
+    },
+    {
+     "zone": "Chat Window",
+     "text": "The chat window is located at the bottom of the screen. It displays all system messages, dialogue logs, and other useful information. Strictly speaking, you can read about all game events here.\n\nIt is worth regularly checking the chat window as you progress through the game, including during combat - in D&D games, events in combat are often described in detail, such as saving throws, successful attacks, and so on.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-09.jpg"
+     }
+    },
+    {
+     "zone": "Spells / Scrolls",
+     "text": "The window for scrolls can be opened from the main interface by selecting a character of the \"Priest/Cleric\" type as active. Otherwise, the \"Priest Scroll\" button will be inactive. Spells can be opened in the same way, but with a character of the \"Wizard\" type selected and the \"Mage's book\" button.\n\nIt is necessary to check these windows (all tabs and descriptions of each spell in the tabs) for all characters to whom they are available. The list of available spells also varies among different characters.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-10.jpg"
+     }
+    },
+    {
+     "zone": "Map",
+     "text": "There are usually two maps - a local one that helps you not to get lost in the current adventure area, and a global one that shows the entire world and the city where you are located in particular. There is usually not much text on these maps.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-11.jpg"
+     }
+    },
+    {
+     "zone": "Journal / Quests",
+     "text": "The journal and quests can be accessed through the same button (\"Journal\") and are updated as the game progresses. New journal entries appear as the story unfolds, and there is also a function to add your own entries, which should not be overlooked. Quests can be both main and side, so this tab will need to be checked more often than the journal tab.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-12.jpg"
+     }
+    },
+    {
+     "zone": "Inventory",
+     "text": "The inventory is very rich in all sorts of windows, containing, of course, text.\nIn BG II, you can check here:\n1. The inventory window itself (interface, character stats).\n2. The window for selecting the color for the character (a square with a color fill located in the middle right of the armor slots).\n3. System messages (large text field to the left of the coins). Here you need to try everything that can trigger these messages. For example, try to equip an item that the character cannot use, try to put a sword on the head, try to touch Boo (whom Minsc's character carries), equip medium armor on a multi-class \"mage/thief\" character, pause the game, and so on.\n4. Items, including:\n- Pop-up hints when hovering over items.\n- Description of the item (opens with a right-click on the item).\n- Windows after successful/unsuccessful use of the item (for example, a scroll).\n- Item identification window (can be called up for items with a purple border).\nEach time you receive a new item, don't forget to check it in the inventory.",
+     "extra": [],
+     "strip": {
+      "h": 4725,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 4050,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-13.jpg"
+     }
+    },
+    {
+     "zone": "Character\nProfile",
+     "text": "In the character profile, complete information about the character can be found. It is important to not only check all the tabs but also to verify the windows for group changes and character settings. In the secondary character settings, the \"Scenario\" window needs to be checked. In the main character window, the \"Export\" window should be verified.\n\nAdditionally, the message under the character's portrait should be checked if they are ready to level up, and the level up window (\"Increase level\" button) should also be checked. In the experience level up window, the \"Information\" button should also be clicked to check the text in the large text window after pressing the button.\n\nFor some characters (like Yoshimo) who can switch to a dual class, the message that appears when clicking the \"Dual class\" button should be checked.",
+     "extra": [],
+     "strip": {
+      "h": 4725,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 4050,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-14.jpg"
+     }
+    },
+    {
+     "zone": "Exit Game",
+     "text": "The text displayed when attempting to exit the game may vary depending on the specific conditions or menus. In some cases, the message may not appear at all, such as when exiting the main menu, but may appear when exiting the game itself.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-15.jpg"
+     }
+    },
+    {
+     "zone": "Save / Load",
+     "text": "The load/save windows can be accessed from the settings menu (gear icon in the game window).\nIn addition to the load and save windows, the following windows should also be checked:\n1. When selecting a saved game during gameplay.\n2. When deleting a saved game in the load window.\n3. The save game window when clicking \"Save\" on an empty slot.\n4. The save game window when clicking \"Save\" on a slot that already has a saved game.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-16.jpg"
+     }
+    },
+    {
+     "zone": "Shrines (cleansing)",
+     "text": "In shrines, players can lift curses, heal themselves, buy thematic items, identify objects, learn rumors, and increase their reputation. To do all this, they need to speak with the person in charge of the shrine and ask for it. After the dialogue, a window will open, in which players should not only check all available additional windows but also try to learn as many rumors as possible and achieve an increase in reputation. This can be achieved through donations (the \"Donate\" button). Rumors are given for each donation, while reputation is earned through a certain (high) level of donations. Players need to check the text when the level of donations is insufficient and when it is sufficient.\n\nAlso, players should check the text in the following situations:\n\n1. Reputation increase in system messages.\n2. When healing.\n3. When identifying an object.\n\nShrines, as well as cleansing mechanics and reputation, may appear in other RPGs in a scattered form or individually. For example, in TESO, there is reputation, but there are no curses that can only be lifted by cleansing. Moreover, there are many different ways to increase reputation. Therefore, for each game, it is necessary to separately clarify and describe how these mechanics are implemented (if they are present in the game at all).",
+     "extra": [],
+     "strip": {
+      "h": 4725,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 4050,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-17.jpg"
+     }
+    },
+    {
+     "zone": "Merchants",
+     "text": "In the game, different merchants specialize in different types of goods. For example, one merchant may only sell scrolls, while another exclusively offers heavy armor. It's worth talking heart-to-heart to each encountered merchant and checking every item they have for sale (if it hasn't been checked before).",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-18.jpg"
+     }
+    },
+    {
+     "zone": "Dialogues",
+     "text": "Dialogues in RPGs are usually very branching with a large number of response options. In dialogue, you should try to capture as much text as possible by selecting response options that imply obtaining new information, and avoiding options that end the dialogue as much as possible. If there is an opportunity to talk to the character again to get missed lines from the first dialogue, it is worth doing so.\n\nIn addition to regular dialogues in a separate window, there may also be storyline dialogues and brief text messages that appear above the characters' heads.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-19.jpg"
+     }
+    },
+    {
+     "zone": "Books",
+     "text": "Often in the game (for example, in houses or library rooms) you can find books in the wardrobes that tell the lore of the game. It is desirable to search both sides to obtain as many books as possible.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-20.jpg"
+     }
+    },
+    {
+     "zone": "Hotel",
+     "text": "In hotels, you can choose a room for the night, as well as have a drink and learn local rumors by talking to the manager and asking for services.\nIn the first tab, you can check descriptions of all four types of overnight stays, and in the second tab, you can have a drink and get rumors.\nThe more expensive the alcohol, the more likely you are to get rumors.\nBe careful, alcohol causes intoxication! It is worth considering that the character can only drink a limited amount of alcohol. However, you can switch to another character and continue drinking.\nAs with the \"Shrine\" option, in other games, these mechanics can be present separately and look different. For example, in some games, hotels may only offer a place to rest, while obtaining drinks and rumors (or other useful post-alcohol information) may require a visit to the bartender or someone similar (as in The Witcher). Or sometimes rumors in the game are obtained from local residents, and drinking and sleeping is not possible at all.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/03-rpg-21.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "MMORPG",
+   "id": "mmorpg",
+   "intro": [
+    {
+     "text": "The main difference between MMORPG and RPG is the presence of additional functionality related to the interaction between a large number of players and the game via the internet.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Starting\nScreen",
+     "text": "The main menu usually offers the option to select a server and manage the login.\nOften, you can find game news or developer notifications here. They either pop up automatically when you visit the game or open when you click a button.",
+     "extra": [],
+     "strip": {
+      "h": 1406,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 703,
+        "w": 1200
+       },
+       {
+        "y": 703,
+        "h": 703,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-01.jpg"
+     }
+    },
+    {
+     "zone": "Character Creation",
+     "text": "When launching the game for the first time, players are usually prompted to create a character.\nThe character creation process in MMORPGs is usually more modest than in RPGs. In this window, players typically have to review the descriptions of all available classes and customization options. It's also worth checking what other information the text may contain. For example, whether there are skill descriptions or pop-up tooltips when hovering over icons.",
+     "extra": [],
+     "strip": {
+      "h": 2081,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 703,
+        "w": 1200
+       },
+       {
+        "y": 703,
+        "h": 703,
+        "w": 1200
+       },
+       {
+        "y": 1406,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-02.jpg"
+     }
+    },
+    {
+     "zone": "Character\nSelection\nWindow",
+     "text": "If there are already created characters, in this window it is possible to choose the character with which to enter the game. Usually, there is little text here, but sometimes when selecting a character, its description may appear additionally.\nAlso, it is often possible to change game settings here.",
+     "extra": [],
+     "strip": null
+    },
+    {
+     "zone": "Controls\nTutorial\n(for mobile devices)",
+     "text": "In mobile MMORPGs, there is usually a tutorial on controls since it differs from PC controls that use a mouse.\nIt's worth mentioning that such a tutorial often appears only once, so it's better to advise testers to take a screenshot of it beforehand and then check it calmly without the fear of missing any details.",
+     "extra": [],
+     "strip": {
+      "h": 703,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 703,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-04.jpg"
+     }
+    },
+    {
+     "zone": "Chats",
+     "text": "Chats in online games often contain many settings and tabs. For example, switching channels for communication, names of emoticons, chat rules, player blocking, and so on.\nIn this case, it is necessary to identify all available windows and pop-up messages for testing in the game and include them in the checklist. It is also important to write about the need to send a message in the chat to check how it will be displayed there.",
+     "extra": [],
+     "strip": {
+      "h": 2109,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 703,
+        "w": 1200
+       },
+       {
+        "y": 703,
+        "h": 703,
+        "w": 1200
+       },
+       {
+        "y": 1406,
+        "h": 703,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-05.jpg"
+     }
+    },
+    {
+     "zone": "Clans /\nGuilds",
+     "text": "Clans exist in most MMORPGs, and you can read about checking them here.",
+     "extra": [],
+     "strip": {
+      "h": 706,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 706,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-06.jpg"
+     }
+    },
+    {
+     "zone": "Dungeons / Instances",
+     "text": "Content that is often played through by a group of players. If there are no cheats and at least one dungeon needs to be checked, it may be necessary to involve several testers for the verification. In case the game is being checked in multiple languages, testers from all of these languages can be combined into one group for this check.\nIt may be necessary to write a mini-guide on how to get a dungeon quest and complete the dungeon.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-07.jpg"
+     }
+    },
+    {
+     "zone": "Additional Features / Functionality",
+     "text": "The rest of the additional functionality in MMOs varies from game to game, depending on the developer's imagination. There are many options, so it makes no sense to list all of these windows here.\nDescription of checking in case there are many similar windows in the game can be found here.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/04-mmorpg-08.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Puzzle RPG",
+   "id": "puzzle-rpg",
+   "intro": [
+    {
+     "text": "Puzzle RPG is a mobile game genre that combines RPG elements with puzzles, often in the form of Match 3 games. Since these games often have many mechanics, it may be better to divide the window checking by mechanics rather than by windows. Alternatively, it may be useful to divide the testing into blocks.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Heroes",
+     "text": "This is usually the foundational and most extensive mechanic in games of this type.\nIt's better to divide the hero check into several steps.\nFor example, like this (using Puzzle Breakers as an example):\n\n1. Window with available heroes\n2. Window/mechanic for hero fragments\n3. Hero catalog window\n4. Hero window (inventory)\n5. Hero skills window\n6. Hero evolution\n7. Hero team\n\nAnd then, in each step, describe in detail the verification of windows, additional windows in these windows, or functionality.",
+     "extra": [],
+     "strip": {
+      "h": 12288,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 10240,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-01.jpg"
+     }
+    },
+    {
+     "zone": "Levels / Battles",
+     "text": "Here, the text can be found in the names of locations and levels, briefing and debriefing windows, names and descriptions of mobs, hints, and pop-up messages during battles.\nIt's easy to miss the text in these areas, so it's helpful to list all the areas or moments in the battle where it can be obtained.",
+     "extra": [],
+     "strip": {
+      "h": 10240,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-02.jpg"
+     }
+    },
+    {
+     "zone": "Clans",
+     "text": "Information about clan descriptions can be found here.",
+     "extra": [],
+     "strip": {
+      "h": 8192,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-03.jpg"
+     }
+    },
+    {
+     "zone": "Chats",
+     "text": "Information about chat descriptions can be found here.",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 970
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-04.jpg"
+     }
+    },
+    {
+     "zone": "City",
+     "text": "There are buildings located in the city where you can evolve heroes, gather hero fragments, craft equipment, and so on.\nIt can be very convenient to specify the first steps for checking these buildings from this location.\nIf there is a castle in the city, the possibility of developing buildings or opening new buildings or territories usually depends on its level. Also, some buildings can only be opened by building something else first.\nIn such cases, it is worth considering the sequence of opening buildings or locations when writing checklist steps.",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 970
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-05.jpg"
+     }
+    },
+    {
+     "zone": "PvP",
+     "text": "This is another mechanic that may require the participation of several (usually two) testers to check. Depending on what the developer has implemented in the game, the following can be paired for testing:\n\n1. The \"You are under attack\" message (possibly even a push notification)\n2. PvP battle logs\n2.1. \"Attack\" button\n2.2. \"Revenge\" button\n2.3. \"Defeat\" text\n2.4. \"Victory\" text\n\nIn the game being tested, none of the above list may be present, it's just a hint of what to expect and what to roughly look for.",
+     "extra": [],
+     "strip": {
+      "h": 4718,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 970
+       },
+       {
+        "y": 2048,
+        "h": 622,
+        "w": 352
+       },
+       {
+        "y": 2670,
+        "h": 2048,
+        "w": 970
+       }
+      ],
+      "file": "img/guide/05-puzzle-rpg-06.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "JRPG",
+   "id": "jrpg",
+   "intro": [
+    {
+     "text": "The main distinctive feature of this genre is the regular encounters with hostile NPCs (mobs) as the game progresses. Therefore, it is worth requesting cheats from the client beforehand that will allow avoiding these collisions or shortening the battle time (a cheat for an instant victory).",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Start Menu",
+     "text": "Usually, it contains a small amount of text. Here, you can usually access the settings window and sometimes select a language.\nWhen switching options in the settings, the text may change, so don't forget to check them as well.",
+     "extra": [],
+     "strip": {
+      "h": 2502,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 1251,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1926,
+        "h": 576,
+        "w": 1024
+       }
+      ],
+      "file": "img/guide/06-jrpg-01.jpg"
+     }
+    },
+    {
+     "zone": "Main Menu",
+     "text": "The main menu usually contains a lot of information.\nDepending on the game, you can find here:\n\n- Inventory\n- Skills\n- Achievements\n- Map\n- Quests\n- Settings\n- Equipment\n- And other things that the developer decides to add\n\nWhen writing a checklist, it is important to make a list of all the available subsections in the main menu and note their features.\nFor example, if the information in windows such as inventory, skills, and similar ones is updated as you progress through the game, this should be mentioned.",
+     "extra": [],
+     "strip": {
+      "h": 2601,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 576,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1251,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1926,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/06-jrpg-02.jpg"
+     }
+    },
+    {
+     "zone": "Tutorials",
+     "text": "In JRPGs, there are usually a lot of tutorials. They can be woven into the story (like the starting tutorial), making them hard to miss, or they can appear as additional hints throughout the game. For example, when interacting with random NPCs, road signs, when gaining a new skill, etc. Often, errors related to formatting can be found in them.\n\nIt's not necessary to specifically indicate the location of each hint, but it's worth warning the tester if the game has tutorials that are easy to miss by accidentally clicking on the screen, for example. Or if there are any other features to pay attention to, or if they are difficult to access.",
+     "extra": [],
+     "strip": {
+      "h": 2576,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 613,
+        "w": 1036
+       },
+       {
+        "y": 1963,
+        "h": 613,
+        "w": 1036
+       }
+      ],
+      "file": "img/guide/06-jrpg-03.jpg"
+     }
+    },
+    {
+     "zone": "Combat",
+     "text": "In JRPGs, battles happen very often, unless the client shared a cheat for skipping random encounters. However, even if such a cheat exists, it's still better to occasionally disable it to check the names and descriptions of new mobs. If random encounters are disabled, battles will only happen as part of the plot, and some mobs may not appear there.\n\nIn the battle window, you should check the entire interface, names of characters, mobs, tactics, and other elements present in the game. Also, don't forget about windows that appear after a battle (sometimes, you need to score a certain number of points in battle to trigger them).",
+     "extra": [],
+     "strip": {
+      "h": 3078,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 576,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1251,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 1827,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 2403,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/06-jrpg-04.jpg"
+     }
+    },
+    {
+     "zone": "Combat\n(Skills and Items)",
+     "text": "Also, usually during battles there is a menu for selecting skills and/or items that can be used. It is worth checking the name and description of the item/skill here.\nNot all items and skills are given from the beginning of the game, so when new ones are obtained, it is important to not forget to check them not only in the main menu, but also in the battle menu.",
+     "extra": [],
+     "strip": {
+      "h": 2502,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 1926,
+        "h": 576,
+        "w": 1024
+       }
+      ],
+      "file": "img/guide/06-jrpg-05.jpg"
+     }
+    },
+    {
+     "zone": "Combat\n(Enemies)",
+     "text": "Very often in battles, you can not only see the names of mobs, but also their descriptions using mechanics like \"Espionage.\" It's worth checking the description for each mob, as well as any other text that is in these windows.",
+     "extra": [],
+     "strip": {
+      "h": 1251,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 576,
+        "w": 1024
+       }
+      ],
+      "file": "img/guide/06-jrpg-06.jpg"
+     }
+    },
+    {
+     "zone": "Dialogues",
+     "text": "In JRPGs, there are also a lot of dialogues. They appear as you progress through the story, side quests, interacting with random NPCs or objects. In addition, repeated interactions can give new dialogue windows. So it's not only worth trying to talk to everyone who can theoretically speak, but also in case of receiving a reply, you should not stop and try to get another one. In general, it's useful to revisit NPCs as you progress through the story. The dialogue can change depending on what is happening in the game.",
+     "extra": [],
+     "strip": {
+      "h": 1251,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 576,
+        "w": 1024
+       }
+      ],
+      "file": "img/guide/06-jrpg-07.jpg"
+     }
+    },
+    {
+     "zone": "Item Acquisition Window",
+     "text": "This window appears when a new item is found. To get all of these windows, players often have to explore the most hidden corners of the game. Therefore, it is recommended to tell the tester not to hesitate to explore the world.\nIn general, in JRPGs, players often have to put some thought and effort into obtaining certain items. It's great if there are video walkthroughs available for the game, as they can help save time and reduce the need for excessive exploration and deliberation.",
+     "extra": [],
+     "strip": {
+      "h": 1251,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 576,
+        "w": 1024
+       }
+      ],
+      "file": "img/guide/06-jrpg-08.jpg"
+     }
+    },
+    {
+     "zone": "Chapters / Locations Names",
+     "text": "Usually indicate the beginning of a new stage in the game. They don't stay on the screen for long, so it's better to take a screenshot of them immediately to check them later.",
+     "extra": [],
+     "strip": {
+      "h": 1288,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 613,
+        "w": 1036
+       }
+      ],
+      "file": "img/guide/06-jrpg-09.jpg"
+     }
+    },
+    {
+     "zone": "Main and Side Quests",
+     "text": "You can usually access the window with the list and description of quests from the main menu. It's worth checking here when receiving or after completing each quest.\n\n- Story quests are difficult to skip, as they are given and completed as you progress through the storyline. It should only be noted that such quests may be divided into stages, and in this case, it is also worth checking the quest window at each new stage to check its description.\n\n- Side quests are either given by interacting with NPCs along the way (they may be marked with a special icon, but also may not be marked, so it's worth being vigilant), or on special quest boards. Sometimes both options can be encountered in the game. In the checklist, it would be good to note exactly how side quests can be obtained in the game.",
+     "extra": [],
+     "strip": {
+      "h": 1251,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 576,
+        "w": 1024
+       },
+       {
+        "y": 576,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/06-jrpg-10.jpg"
+     }
+    },
+    {
+     "zone": "Pause Menu",
+     "text": "It could be encountered in some games.\nIf a pause menu can be accessed during gameplay (e.g. during combat or elsewhere), it should be noted in the checklist to ensure that the window is checked and not overlooked.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/06-jrpg-11.jpg"
+     }
+    },
+    {
+     "zone": "Shops and Vendors",
+     "text": "They can be found throughout the game, most commonly in cities but sometimes outside of them.\nWhen interacting with merchants, all dialogue options should be checked. In the actual shop, all items for sale, upgrades, and any other offers from the merchant/shop should be examined (all offers should be listed in the checklist).",
+     "extra": [],
+     "strip": {
+      "h": 1901,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 613,
+        "w": 1036
+       },
+       {
+        "y": 1288,
+        "h": 613,
+        "w": 1036
+       }
+      ],
+      "file": "img/guide/06-jrpg-12.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Match 3",
+   "id": "match-3",
+   "intro": [
+    {
+     "text": "Match 3 is typically a genre of mobile games, but sometimes the Match 3 mechanic is also found within games of other genres.\nBelow is an example of a game where the Match 3 mechanic is the core gameplay feature.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Start Loading Screen",
+     "text": "Usually contains minimal text, but it still has some. It's important to keep in mind because such screens may be skipped out of old gaming habit.\nMost often, the text provides information about the game loading process.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-01.jpg"
+     }
+    },
+    {
+     "zone": "Start Screen",
+     "text": "Sometimes appears after the loading process is complete.\nOccasionally, there is an option to select the language, and it's important for testers to pay special attention to this function in order to switch the language as early as possible (if the game launches in a language other than the one being tested).\nMost often, this screen also displays the game title. If the title requires translation, it should be noted in the checklist.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-02.jpg"
+     }
+    },
+    {
+     "zone": "Start Tutorial",
+     "text": "Usually begins right from the start of the game, guiding the player through the initial levels and mechanics and preventing free exploration until it is completed.\nIt is checked linearly, and the main focus is on not skipping any pop-up windows, messages, or button labels along the way.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-03.jpg"
+     }
+    },
+    {
+     "zone": "Main Screen",
+     "text": "The screen that appears at the start of the game and is revisited after completing levels.\nTypically, there isn't much text on this screen, but it serves as a convenient hub to access different windows for testing purposes.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-04.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "It's better to go to the settings right after the startup tutorial.\n\n1. Usually, Match 3 games don't have many settings, but it's worth checking the settings window and see if anything changes when buttons are pressed.\n2. Also, don't forget about the Credits section as translation issues often occur there.\n3. Log in if the game provides such an option. It may change the text on the button and provide additional texts.\n4. Try resetting the progress if the game offers this feature.",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-05.jpg"
+     }
+    },
+    {
+     "zone": "Shop",
+     "text": "You can access this screen either from the main game screen or when attempting to purchase something that is currently beyond your means.\nIn addition to checking the screen itself, it is advisable to click on the prices of the items (without confirming the purchase to avoid spending your own money, especially if there are no cheats available for purchases). Sometimes, item names can also be found here, and it's worth checking them as well.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-06.jpg"
+     }
+    },
+    {
+     "zone": "Not Enough Currency!",
+     "text": "It appears when attempting to purchase something with insufficient in-game currency.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-07.jpg"
+     }
+    },
+    {
+     "zone": "\"Please Rate Us!\" Window",
+     "text": "It usually pops up unexpectedly during gameplay. Typically, selecting a response doesn't result in new text appearing.\nHowever, sometimes if the window includes a question like \"Do you like the game or not,\" there's a higher chance of obtaining the text by answering \"No\" (as both options are typically unavailable without cheats).",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-08.jpg"
+     }
+    },
+    {
+     "zone": "Game Tutorials",
+     "text": "Tutorials for new mechanics/boosters are usually encountered throughout the game, and it would be beneficial to gather information from the client regarding which levels have tutorials and whether cheats exist or can be used to access these levels. If no information or cheats are available, it is advisable to independently identify and document these levels in the checklist, allowing testers to focus on them more attentively.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-09.jpg"
+     }
+    },
+    {
+     "zone": "Dialogue Windows",
+     "text": "Before and/or after the levels, there may be story/event dialogues (or dialogue windows) that occur. It is important to document the timing of these dialogue moments in the checklist.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-10.jpg"
+     }
+    },
+    {
+     "zone": "Health Mechanics",
+     "text": "In Match 3 games, there is often a \"Health\" mechanic where the player typically loses one unit upon losing a level. It is important to check the text when the health is full, when one level has been lost, and when there are no more units of health remaining.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-11.jpg"
+     }
+    },
+    {
+     "zone": "Levels",
+     "text": "On the levels themselves, text is usually encountered in the following situations:\n\n- In the level briefing.\n- In the pause menu.\n- Upon winning a level.\n- Upon losing a level (sometimes, upon the first loss, players are offered to purchase or try an additional attempt, this window should also be included in the checklist).\n- When attempting to exit the level.\n- As popup messages during gameplay on the level (such as \"Great job!\" or \"Combo!\" when making combinations or receiving hints about the game).\n- In the descriptions of boosters before and after unlocking them (if they are available).",
+     "extra": [],
+     "strip": {
+      "h": 10240,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-12.jpg"
+     }
+    },
+    {
+     "zone": "Additional Mechanics: Decoration",
+     "text": "Apart from progressing through Match 3 levels, players are frequently presented with the option to enhance the game environment using currency earned from completing these levels. This involves activities such as decorating cafes, developing islands, and more.\nAs a result, the game may feature additional items that should be checked for their names and descriptions. It's also important to pay attention to any accompanying dialogues or conversations related to these activities.",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-13.jpg"
+     }
+    },
+    {
+     "zone": "Exit Game",
+     "text": "Try exiting the game. Sometimes it triggers an additional window or prompt.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/guide/07-match-3-14.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Adventure",
+   "id": "adventure",
+   "intro": [
+    {
+     "text": "Adventure games, as a rule, are a genre where players embark on a storyline, solving puzzles along the way.\nSince completing the game can be challenging due to the quantity or complexity of puzzles, it is advisable to search for a walkthrough online or consult with the client. Otherwise, it may be necessary to describe the walkthrough of the entire game or specific moments in the checklist.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Key Points",
+     "text": "It is advisable to avoid progressing through the storyline until the maximum amount of text is obtained at the current stage. It's better to interact with all objects/locations/characters to the fullest extent possible from the start. Otherwise, it may happen that returning to that text later becomes impossible.",
+     "extra": [],
+     "strip": null
+    },
+    {
+     "zone": "Tutorials",
+     "text": "Tutorials can occur both at the beginning of the game and throughout its progression.\nFor more detailed information about tutorials, you can refer to the \"Common Windows/Mechanics\" tab.",
+     "extra": [],
+     "strip": {
+      "h": 2026,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 676,
+        "w": 1200
+       },
+       {
+        "y": 1351,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-02.jpg"
+     }
+    },
+    {
+     "zone": "Interaction with Objects/ Characters",
+     "text": "Usually, when hovering over an interactive object, the cursor's appearance changes. The types of interactions typically include:\n\n1. \"Eye\" - allows the player to examine something.\n2. \"Hand\" - indicates that the object can be picked up.\n3. \"Gear\" - signifies that the object can be interacted with under specific conditions (e.g., using a suitable item from the inventory).\n4. \"Mouth\" - indicates the possibility of initiating a conversation.\n5. \"Plus\" - suggests that the object can be combined with another item.\n6. \"Arrow\" - signifies the option to move to a different location.\n(The visual appearance and names, as well as the presence of these mechanics, may vary from game to game.)\n\nDifferent types of interactions can trigger different character responses. For example, attempting to use the wrong item or trying to leave at the wrong time or in the wrong direction may result in different dialogue lines from the character.",
+     "extra": [],
+     "strip": {
+      "h": 2193,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 619,
+        "w": 858
+       },
+       {
+        "y": 619,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 1518,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-03.jpg"
+     }
+    },
+    {
+     "zone": "Character Dialogues",
+     "text": "Character dialogues appear at the top (or bottom) of the screen or above the character's head. To trigger them, the player needs to progress through the story or interact with objects or other characters (as mentioned earlier).\n\nTo obtain as many dialogues as possible, it's advisable to interact with all objects that cause the cursor to change (sometimes multiple times). Additionally, attempting to use an item in the wrong place can sometimes trigger dialogue lines such as \"That doesn't work,\" so it's worth exploring different interactions and experimenting with various objects.",
+     "extra": [],
+     "strip": {
+      "h": 1574,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-04.jpg"
+     }
+    },
+    {
+     "zone": "Quests",
+     "text": "When a specific button is pressed, quests can either open in a separate window or appear as a pop-up message.\nIt's important not to forget to trigger this window/message each time a new quest is received and/or when the previous quest is completed.",
+     "extra": [],
+     "strip": {
+      "h": 673,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 673,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-05.jpg"
+     }
+    },
+    {
+     "zone": "Cutscenes",
+     "text": "Sometimes they appear as you progress through the storyline (between chapters, for example).\nThey can resemble comic-style panels (and in that case, it's important to carefully watch for text overflow) or video inserts with subtitles.\nUsually, cutscenes also include a \"Skip\" button.",
+     "extra": [],
+     "strip": {
+      "h": 1798,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-06.jpg"
+     }
+    },
+    {
+     "zone": "Instructions for Mini-Games",
+     "text": "If they are present in the game, they usually open when you press a button marked with \"i\", \"?\", or a similar symbol. They provide a description of the mini-game rules. It's important not to forget to open the instructions every time a new mini-game is launched.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-07.jpg"
+     }
+    },
+    {
+     "zone": "Dialog Logs",
+     "text": "They are not present in all adventures, but sometimes they do appear. Usually, it's a window where you can review the recent dialogues. It's a very useful mechanic that allows you to revisit missed text.",
+     "extra": [],
+     "strip": {
+      "h": 899,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-08.jpg"
+     }
+    },
+    {
+     "zone": "Dialogs",
+     "text": "Sometimes games feature other characters with whom the protagonist can interact. When encountering these characters, it's worth attempting to engage with them until their unique dialogues are exhausted.",
+     "extra": [],
+     "strip": {
+      "h": 2249,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1574,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-09.jpg"
+     }
+    },
+    {
+     "zone": "Reward Notification Window",
+     "text": "This window appears in some games as players progress, often after successfully completing a mini-game.",
+     "extra": [],
+     "strip": {
+      "h": 899,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-10.jpg"
+     }
+    },
+    {
+     "zone": "Items",
+     "text": "Each time you receive a new item in the inventory, it is worth clicking/hovering over that item to check its name.",
+     "extra": [],
+     "strip": {
+      "h": 219,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 219,
+        "w": 744
+       }
+      ],
+      "file": "img/guide/08-adventure-11.jpg"
+     }
+    },
+    {
+     "zone": "Achievements",
+     "text": "If achievements are present in the game, they are usually located somewhere in the main menu.\nYou can find more information about achievements in the \"Common Windows/Mechanics\" tab.",
+     "extra": [],
+     "strip": {
+      "h": 2473,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       },
+       {
+        "y": 899,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1574,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-12.jpg"
+     }
+    },
+    {
+     "zone": "HOG",
+     "text": "Hidden Object Games (HOGs) can appear as one of the mini-games during the gameplay.\nYou can find more information about HOGs in the \"Common Windows/Mechanics\" tab.",
+     "extra": [],
+     "strip": {
+      "h": 899,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 899,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/08-adventure-13.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Platformer",
+   "id": "platformer",
+   "intro": [
+    {
+     "text": "In classic pure platformers, there is usually not much text - primarily story text that appears on the screen as the game progresses.\nTesters may face difficulties in completing the platforming part of the game, so it is worth asking the clients for an invincibility cheat to save testers from spending too much time attempting to pass challenging sections. However, it would be better if the tester has experience in games of this genre, as even with invincibility mode, completing the game can still be challenging. It is also desirable to have both a keyboard and a controller for testing.",
+     "strip": null
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Start Screens",
+     "text": "Usually, there is not much text in this area. It is important to specifically mention in the checklist any windows that appear briefly (especially if they only appear during the initial launch of the game) as they can be easily missed.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-01.jpg"
+     }
+    },
+    {
+     "zone": "Difficulty",
+     "text": "Difficulty levels are typically chosen in the game's settings or at the start of a new game. If the difficulty is selected at the beginning, it is often not possible to return to that window later in the game. Generally, the choice of difficulty level does not affect the text, so you can choose the easiest level.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-02.jpg"
+     }
+    },
+    {
+     "zone": "Main Menu",
+     "text": "In platformers, the main menu usually has a few options. The most text is typically found in the settings. Sometimes, the text in the control settings may change depending on what input device the player is currently using. For example, if the player is using a keyboard, the settings will show the key bindings. So, if the control settings only display keyboard bindings, it's worth switching to a controller if possible and opening that window again - the text may change. In such cases, it is important to note this in the checklist.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-03.jpg"
+     }
+    },
+    {
+     "zone": "Story Text, Dialogues",
+     "text": "Narrative text can appear during the game as the story progresses, both in the center of the screen and, for example, as labels on objects in the game, on walls, etc. Sometimes, in order to obtain all of this text, additional puzzles need to be solved (as an example, in Shady Part of Me), and in that case, it may be necessary to find and include the solutions to these puzzles.\nDialogue text usually appears either above the characters' heads or at the bottom of the screen.",
+     "extra": [],
+     "strip": {
+      "h": 2000,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 650,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-04.jpg"
+     }
+    },
+    {
+     "zone": "Tutorials",
+     "text": "Usually in platformers, tutorials provide information about the game controls. The basic tutorial is given at the very beginning of the game, but tutorials can also be encountered throughout the game as you progress. For example, when acquiring a new mechanic or when a new way to apply a basic mechanic is introduced.",
+     "extra": [],
+     "strip": {
+      "h": 2675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 650,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-05.jpg"
+     }
+    },
+    {
+     "zone": "Map",
+     "text": "The map is crucial in platformers because it's easy to get lost in such games, although there is usually not much text involved.\nHowever, it makes sense to highlight if the map has any text-related features, such as displaying the current objective, as seen in Ori.",
+     "extra": [],
+     "strip": {
+      "h": 1325,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 650,
+        "w": 1200
+       },
+       {
+        "y": 650,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-06.jpg"
+     }
+    },
+    {
+     "zone": "Chapter\nTitles",
+     "text": "Chapter titles are not present in all platformers. If they are included, they appear in the story at the beginning of each new chapter, either as a separate screen or as a text overlay on the game screen. Often, the chapter title is displayed for a limited amount of time. In such cases, it is important to mention it in the checklist, so that testers are aware and can capture the text before it disappears.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-07.jpg"
+     }
+    },
+    {
+     "zone": "Location Names",
+     "text": "Location names appear on the screen when transitioning between locations.\nThe name may be displayed for a short period of time or until the player progresses further within the location.",
+     "extra": [],
+     "strip": {
+      "h": 1253,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 578,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-08.jpg"
+     }
+    },
+    {
+     "zone": "Items",
+     "text": "Items are often scattered throughout the location, and sometimes they can be challenging to acquire. It is important to assess the uniqueness of the text displayed when picking up a new item. If the text is generic and not unique for each item, it may not be necessary to search for all items. However, if each item provides a unique text upon pickup, it may be necessary to seek or create a walkthrough to obtain all the text in the game.\n\nIn some games, item descriptions can be viewed not only when picking up the item but also later in the main menu (such as in the inventory). In such cases, it is important to draw the testers' attention to checking item descriptions wherever they are present in the game. Additionally, it would be helpful if the developer can provide cheats or saves that allow for thorough checking of all objects in the inventory.",
+     "extra": [],
+     "strip": {
+      "h": 2000,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 650,
+        "w": 1200
+       },
+       {
+        "y": 1325,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-09.jpg"
+     }
+    },
+    {
+     "zone": "Weapons, Talismans",
+     "text": "Sometimes in platformers, there are additional mechanics present. For example, there may be the ability to dress up and equip the character. For the most part, this replaces or expands upon the item acquisition mechanics described above and is tested in a similar manner.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-10.jpg"
+     }
+    },
+    {
+     "zone": "Skills",
+     "text": "Usually, the description of a skill can be found after acquiring it in a dedicated section of the main menu. At the beginning of the game, there may be either no skills or very few of them. Fortunately, in most games, all skills can be obtained by progressing linearly through the game. In other cases, it would be good to find out how skills are obtained outside the linear storyline.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-11.jpg"
+     }
+    },
+    {
+     "zone": "Quests",
+     "text": "In platformers, there are often both linear quests and side quests present. It's difficult to skip the main storyline quests as they are given as you progress through the storyline, but to access side quests, it's important not to forget to interact with various NPCs or active objects.\nThe quest description can usually be found in a dedicated section of the main menu or on the map. It's recommended to refer to it every time you receive a new quest or update the current one.",
+     "extra": [],
+     "strip": {
+      "h": 1325,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 650,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-12.jpg"
+     }
+    },
+    {
+     "zone": "Game Saved!",
+     "text": "In some platformers, there are checkpoints (or even manual game saving options). After saving, there is often a text notification that appears. It's easy to miss, so it's important to pay special attention to its presence during testing.",
+     "extra": [],
+     "strip": {
+      "h": 578,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 578,
+        "w": 1200
+       }
+      ],
+      "file": "img/guide/09-platformer-13.jpg"
+     }
+    }
+   ]
+  }
+ ],
+ "lqa": [
+  {
+   "title": "Triternion Mordhau",
+   "id": "triternion-mordhau",
+   "intro": [
+    {
+     "text": "Don't forget to check the loading screens along the way.",
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-intro1.jpg"
+     }
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Main menu",
+     "text": "Check all the visible text in 7 sections at the top of the screen: tap all the tabs, buttons, checkboxes, etc. Don't forget to hover over or click the \"i\" icons.\n\nIn the Fight section, check all the tabs, but do not engage in a battle yet.\n\nAlso, if you choose your custom mercenary in the Armory > Customization section, 3 new buttons will appear. Click them and check the text there, too.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-01.jpg"
+     }
+    },
+    {
+     "zone": "Tutorial",
+     "text": "1. In the Main menu, choose Fight > Training > Combat Tutorial.\n\n2. Go through the tutorial.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-02.jpg"
+     }
+    },
+    {
+     "zone": "Match (with cheats)",
+     "text": "1. Launch the first match using the cheat: open the console (key ` or bound in options) and type changelevel INV_Castello_0\n\n2. Pay attention to the initial windows, start the match.\n\n3. During the match, press the \"x\", \"b\", \"m\", \"y\", and \"u\" buttons to see the text there. Also, press the \"1\" button to see the weapon menu.\n\n4. Press the \"Esc\" button, press the \"Quit game\" icon > Pay attention to the text there, then return to the game.\n\n5. Follow the tasks, interact with the task objects, ladders, etc.\n\n6. Die one time (for example, jump out of the window on the 2nd floor)\n\n7. Complete/fail the task, pay attention to the debriefing text.\n\n8. Repeat steps 2 and 5 for the next maps (to load them, open the console (key ` or bound in options) and type \"changelevel DESIREDMAP\" where DESIREDMAP is one from the list below):\n\nINV_Grad_0\nINV_Crossroads_0\nINV_Grad_1\nINV_Taiga_0\nINV_Camp_1\nINV_Feitoria_0\nFL_CastelloFL_Taiga\nFL_MountainPeak\nFL_Camp\nFL_Grad\nFL_Crossroads\nFL_Feitoria\n\nIt's better to switch the mercenary type each time you start the new match so you can check different \"Spawn as\" messages.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-03.jpg"
+     }
+    },
+    {
+     "zone": "Match (without cheats)",
+     "text": "You can also play different matches via the \"Fight\" section to see if you can find any extra text there.\nBe careful, though: Without cheats, there might be many angry NPCs, and you might be killed fast.\n\nAnd check the loading messages during the match loading (there are 3 of them).",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-04.jpg"
+     }
+    },
+    {
+     "zone": "Match (idle kick)",
+     "text": "During the match, if you won't be doing anything for a long period of time, you will be kicked from the server. Check this message, too.",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/01-triternion-mordhau-05.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Rome Test Plan (Content)",
+   "id": "rome-test-plan-content",
+   "intro": [],
+   "zones": [
+    {
+     "zone": "Not to Check",
+     "text": "Note that this is a content check, so we don't need to check any non-content windows, such as:\n1. Event quests, buildings, dialogues (they are all marked with the special frame), windows, diary (red diary tab).\n2. Mini-events windows and dialogues.\n3. Monsters tutorials, windows, quests, and dialogues (appears after completing Snake on the Grass quest line).",
+     "extra": [],
+     "strip": {
+      "h": 3134,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 719,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-01.jpg"
+     }
+    },
+    {
+     "zone": "First Screen",
+     "text": "The first screen you see when launching the game.\nCheck this window and also click on the \"gear\" icon at the top left of the screen and check the \"Legal\" window (\"?\" button).",
+     "extra": [],
+     "strip": {
+      "h": 2415,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-02.jpg"
+     }
+    },
+    {
+     "zone": "Tutorial Skip Window",
+     "text": "At the beginning, game asks if you want to skip the intro tutorial. Choose \"No\".",
+     "extra": [],
+     "strip": {
+      "h": 805,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1033
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-03.jpg"
+     }
+    },
+    {
+     "zone": "Starting Tutorial",
+     "text": "Then the starting tutorial begins.\nIt's quite linear, you won't be able to go anywhere else until it ends.\nSo, follow the tutorial and check all the windows and popups on the way.\nBe extra attentive here, though! Some of these windows are easily skippable by misclick. So don't rush and click on the windows only if you are sure that you have already checked all the popups here.",
+     "extra": [],
+     "strip": {
+      "h": 2415,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-04.jpg"
+     }
+    },
+    {
+     "zone": "Level Up Windows",
+     "text": "1. Check the congratulation window when you getting a new level.\n2. Click on and check heck the reward items here.\n\nNote: You don't need to check similar items twice. So if you already checked, for example, \"Crystals\" resource item, you can ignore it ever since.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-05.jpg"
+     }
+    },
+    {
+     "zone": "Additional Windows",
+     "text": "While playing the game, you'll occasionally get the additional (non story) pop up windows / texts. You'll be able to get four of them using the cheats (Daily Rewards string at the end of this test case), but others you'll have to catch during linear walkthrough. So be alert and check these windows when you see them.",
+     "extra": [],
+     "strip": {
+      "h": 3220,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-06.jpg"
+     }
+    },
+    {
+     "zone": "Journal: Locked Pages",
+     "text": "Click on the Journal button at the bottom of the screen.\nCheck all the locked pages. (If TLE was unlocked, there will be two tabs—green and red. Check only the green tab, with content quests).\n(Don't click on the pages themselves, you might accidentally unlock the page. It'll level you up immediately and might mess up some quests).",
+     "extra": [],
+     "strip": {
+      "h": 2329,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 719,
+        "w": 922
+       },
+       {
+        "y": 719,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1524,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-07.jpg"
+     }
+    },
+    {
+     "zone": "Areas",
+     "text": "Click on the locked \"Areas\" button to get the message about unlocking the Workshop.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-08.jpg"
+     }
+    },
+    {
+     "zone": "Juno's Bird Statue & Settlers Gifts",
+     "text": "1. Find the bird statue (when it wasn't unlocked yet) on the map and click on it.\n2. Get level approx. 10 (better to do this linearly while checking the quests), enter Villa building, get the Juno Token tutorial (don't skip it), check it.\n3. Click on the treasure chest, find the Juno token, check it too.\n4. Win the game after the tutorial (use can use cheats for this), check the Juno treasure chest tutorial on the map.\n5. Check Juno Gifts quest.\n6. Along with the Juno tutorial and quests you'll probably get the Settlers' Gifts tutorial and quests. Check them too (if you haven't earlier).",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-09.jpg"
+     }
+    },
+    {
+     "zone": "Locked buildings",
+     "text": "After the starting tutorial ends, click on and check all the locked buildings on the map. Check their names and the description.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-10.jpg"
+     }
+    },
+    {
+     "zone": "Quests",
+     "text": "Most of the quests you can get linearly—you get the next quest after completing the previous one.\nYou can find the quests on the right side of the screen. To complete the quest, just tap on its name.\n\n1. Check all the quests, briefings (also, click and check the reward items here) and debriefings.\nQuests are connected to the buildings, so if there is no more quest on the right side of the screen, but there are still locked buildings on the map, just level up a bit until you get the quests for the next building.\n2. Check the \"New\" message when you're getting the new quest.\n3. When you complete a quest, the pop up with the collection items and name appears for a short time from the right side of the screen. Try to check the collection name (at least check if it is present and there is no technical text).\n4. When you get the blueprints quests, find the building that requires these blueprints (name of the building is usually written in the quest ID, which you can find above the quest window). Click on the building and then click on the blueprints here, check the text.",
+     "extra": [],
+     "strip": {
+      "h": 3220,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-11.jpg"
+     }
+    },
+    {
+     "zone": "Buildings: Prebriefing / Briefing Windows Check",
+     "text": "You'll get access to the Unlock / Early Unlock prebriefing windows of the buildings when you reach corresponding player level.\nYou can find most of the windows mentioned below while checking the quests and then you can check the rest of them using the cheats.\nThat's how you can check all the buildings with the cheats:\n1. For early unlock window, find the locked building with the lowest level, then your player should reach the level of this building minus 1. (Note that only buildings with the level 8 and higher have early unlock.)\nYou can get the needed level using the cheats: Open the cheat panel (button with FPS numbers at the top right of the screen), then click the \"Level +1 /+10 / +50\" button.\n2. For unlock window, find the locked building with the lowest level, then your player should reach the level of this building. (Some of the buildings require blueprints to be found before the unlock, check these windows too. You can unlock these buildings after by clicking on their name.)\n3. Unlock the building, check the dialogue.\n4. Check the debriefing of the unlocked window, also check the items you can find here.\n5. Click the \"Show blueprint dialog\" and \"Show early unlock\" buttons to check the corresponding dialogues. (Note that \"Show early unlock\" button works only if the building has early unlock feature, otherwise the game will crash.)\n6. Level up the building by clicking on its name in the briefing window => Close the building window and check building name on the map. Keep doing it until the building reaches its max level.\n7. Repeat steps 1-6 above until you're out of buildings.",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-12.jpg"
+     }
+    },
+    {
+     "zone": "Buildings: Match 3",
+     "text": "On the Match 3 levels of the buildings, you should check:\n1. Tasks (like \"Collect 25 Grapes\") for each building.\n2. New mechanics tutorial (Appears usually on the first level of the 1st level building) for each building.\nNext steps need to be checked only once:\n3. Combo texts (to get them, open the cheat panel and click \"Combo texts\" button).\n4. Other floating text (Like \"No more moves\"). Easiest way to get it all is to use the cheat \"Test grinds\" from the building briefing window, game will start to play on its own then.\n5. Boosters tutorials (if you didn't check them all during the main tutorial).\n6. Boosters description. For that, spend all the boosters and check their windows when you don't have one. Also, using cheats spend all the crystals (FPS button => Show resource panel => -1KK in crystals area) and try to buy the booster.\n7. Rewards chest (icon looks like chest with a scroll in it). Check an items here, too.\n8. \"Second chance\" tutorial. For that, lose the game (FPS button => Lose Game), tutorial about additional moves should appear.\n9. Leaving the level. For that, tap the pause button, then tap the exit button. \"Are sure you want to return to the map\" window should appear.\n10. Text after winning / losing the level, debriefing window (check an items in these windows, too).",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-13.jpg"
+     }
+    },
+    {
+     "zone": "Achievements: Statues",
+     "text": "You'll find these statues on the map.\nStart checking them when you haven't got them yet (they don't look like statues yet).\nYou can locate all the statues on the map using cheats: FPS counter => Other => Hint Totems.\nCheck the text during the steps:\n1. Click on the first statue.\n2. Click on the arrow on the right side of the screen to get to the locked rank window.\n3. Return to the 1st rank window (using the arrow on the left side of the screen) click on the \"Rank Up\" cheat button.\n4. Move to the next rank window, click on the \"Rank Up\" cheat button again.\n5. Repeat these steps until the last rank window.\n6. Take a couple of steps back to get to the \"Level Reached\" window.\n7. Close the window, click on the next statue.\n8. Repeat steps 2-7 until you check all the statues.",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-14.jpg"
+     }
+    },
+    {
+     "zone": "Achievements: Congratulation Windows",
+     "text": "After fulfilling all the requirements necessary for getting an achievement you'll get a congratulation window. Don't forget to check these windows, too.",
+     "extra": [],
+     "strip": {
+      "h": 805,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-15.jpg"
+     }
+    },
+    {
+     "zone": "Journal: Full Check",
+     "text": "After checking the quests, all the Journal pages should be unlocked.\nIn this case, just read the text on all the pages. (If TLE was unlocked, there will be two tabs—green and red. Check only the green tab, with content quests.)\n\nIf for some reason you have some pages locked (for example, you had to reset the game at some point), you can unlock them using the cheats:\n1. If the whole page is locked, click on the \"Assignment locked\" area to unlock it.\n2. To unlock / complete the tasks on the page, click \"Unlock\" and \"Complete\" cheat buttons accordingly.\n(Note that if you unlock tasks on the page with the cheats, you might not get the last note, the epilogue. So it's better not reset the game after checking the quests until you check the journal.)\n3. Also, check the Journal Resource Chest when you get the chance. For this, journal page should be unlocked, but story shouldn't be completed yet. Otherwise, chest won't be available.",
+     "extra": [],
+     "strip": {
+      "h": 3134,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 719,
+        "w": 922
+       },
+       {
+        "y": 719,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1524,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2329,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-16.jpg"
+     }
+    },
+    {
+     "zone": "Collections",
+     "text": "To get all the collections, you can get player level 100 using cheats.\nIn the collections window you should check:\n1. Tabs tutorial messages.\nThey appear when you enter the collections window for the first time, only once. So be attentive and don't lose them by misclicking on the area.\nClick on the all the tabs to check the text for each tab. You should check the text for both locked and unlocked \"Events\" and \"Monsters\" tabs. So if these tab were already unlocked when you visit the collections, you'll have to return there and check them after the game reset, when they are locked.\n2. Click on the \"i\" button on the top of the screen to check the Info About the Wishlist window.\n3. Choose the \"All\" tab. In each collection there, check:\n- The name of the collection.\n- Rewards section, reward items.\n- Resource shop, resource items here. Try to buy the resources when you have 0 crystals.\n- Collection items, their names and description.\n- Final collection item. The description of this item might say \"A piece from the Collection_name collection\" (if it's part of a rarity) or \"Final collection item of Collection_name\" (if it's not part of a rarity). It's not a bug.\n- Congratulation windows for completing the collection. To get them, click on the top of the final collection item picture.\n4. Choose the \"Rarities\" tab. In each collection there, check the same windows/texts as in the \"All\" tab with the exception of the steps about the collection items.\nIn the items description here you should check only the description text. It should say: \"A piece from the Rarity_name (name of the rarity you currently checking) collection\".\nAlso, check the name and description final collection item it should describe the rarity effects.\n\nHint: You can hide the Collection Search cheat window by clicking on the \"Collected:\" text below.",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-17.jpg"
+     }
+    },
+    {
+     "zone": "Shop",
+     "text": "Enter the Shop, click on and check all the items and tabs here.\nTry to buy each item when you have 0 crystals.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-18.jpg"
+     }
+    },
+    {
+     "zone": "Inventory",
+     "text": "1. Fill the Inventory with items using cheats (FPS button => Other => Add items).\nOr, if cheat doesn't work check the inventory after the linear quest check.\n2. Enter the inventory, click on and check all the items and tabs here.",
+     "extra": [],
+     "strip": {
+      "h": 805,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-19.jpg"
+     }
+    },
+    {
+     "zone": "Daily Rewards",
+     "text": "1. Expand the cheats, in the \"Player\" tab find Daily Rewards Cheats area.\n2. Click on Next Day cheat approx. 5 times => Close the cheats panel and check the Welcome Back! windows (there should be s 5 days). Also, in these windows, click on the Talisman image and check the description.\n3. Click on Next Day Briken cheat => Close the cheats panel and check the Welcome Back! window with broken streak. Try to restore streak when you don't have crystals.\n4. Click on Talisman cheat => Close the cheats panel and check the Welcome Back! window with talisman and check the windows after.\n5. Then find the talisman on the right side of the screen and check its name and description.",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-20.jpg"
+     }
+    },
+    {
+     "zone": "Marketing Windows",
+     "text": "1. Expand the cheats, in the \"Other\" tab find area with Marketing windows cheats.\n2. Click on the Crystal cheat, close the cheats and check the windows.\n3. Do the same with Chests, Flash, and FMD cheats.",
+     "extra": [],
+     "strip": {
+      "h": 4025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 1610,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 2415,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 3220,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-21.jpg"
+     }
+    },
+    {
+     "zone": "Bank",
+     "text": "Click on the Crystal or Coins icon on the main map to get to the Bank.\nCheck both tabs there.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-22.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "Click on the \"Gear\" button, check the settings window.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-23.jpg"
+     }
+    },
+    {
+     "zone": "Loading Screen Hints",
+     "text": "You can check these windows using cheats: Click on the FPS counter => Other => Loading screen hints\nUse \"Next hint\" button to switch to the next loading screen.",
+     "extra": [],
+     "strip": {
+      "h": 1610,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       },
+       {
+        "y": 805,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-24.jpg"
+     }
+    },
+    {
+     "zone": "Exit the Game",
+     "text": "Press \"Esc\" button while on the main map to get this window.",
+     "extra": [],
+     "strip": {
+      "h": 805,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 805,
+        "w": 1036
+       }
+      ],
+      "file": "img/lqa/02-rome-test-plan-content-25.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "title": "Fling to the Finish",
+   "id": "fling-to-the-finish",
+   "intro": [
+    {
+     "text": "Please don't forget to check the loading screens along the way (there are 8 of them, you can find the text for them in the lockit, \"Loading Tips\" section).",
+     "strip": {
+      "h": 4050,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 3375,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-intro1.jpg"
+     }
+    }
+   ],
+   "zones": [
+    {
+     "zone": "Initial Screens & Main Menu",
+     "text": "Launch the game, check the screens.\nCaution! Don't miss out the copyright music message, you'll get it only once.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-01.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "- Choose the \"Setting\" menu.\n(Important note: In the \"General\" tab you might get the popup text about the game data tracking. It might be your only chance to catch that text, so please be extra attentive).\n- Check all the tabs and drop-down lists.\n- Try to remap any key in the \"Keybinds\" tab.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-02.jpg"
+     }
+    },
+    {
+     "zone": "Credits",
+     "text": "- Choose the \"Credits\" menu.\n- Check credits.\n- Press the spacebar (or \"Back\" key on your keypad) to get the \"Skip\" text. (Hold it in case you want to actually exit this window).",
+     "extra": [],
+     "strip": {
+      "h": 675,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-03.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Lobby Section, Joining the Room",
+     "text": "- Choose the \"Campaign\" menu.\n- Choose \"Invite Friends\" (the tip at the top right of the screen tells you what button you should use for this, or you can just click on this tip).\n- Click \"Join Room\" without entering any code.\n- Enter any random code with some numbers in it and click \"Join Room\" again.\n- Enter any random 5-letter code (without any numbers or special characters, just letters) and click \"Join Room\" for the last time.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-04.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Lobby Section, Creating the Room",
+     "text": "- Choose \"Create Room and Invite Friends\".\n- After creating the room, check the window (the \"Room Code\" text) and escape back to the Main Menu.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-05.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Lobby Section, Making the Team",
+     "text": "- In the Lobby, start making a team (you might need a controller for this).\n- Choose \"2 players\", then take a step back.\n- Choose \"1 player\", confirm the choice.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-06.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Worlds, Levels",
+     "text": "- Make a Team at the previous step, press \"Start\".\n- Browse through the worlds.\n- Enter the Dangerous Deserts world.\n- Browse through the levels.",
+     "extra": [],
+     "strip": {
+      "h": 2700,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-07.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Tutorial",
+     "text": "- After entering the Dangerous Deserts world, enter the Tutorial level.\n- Press Esc (or \"Start\" if you use the controller) button to get to the Pause menu, then return to the game.\n- Play the level paying attention to the tutorial text.\n- After finishing the level, check the debriefing text.",
+     "extra": [],
+     "strip": {
+      "h": 3375,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2025,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 2700,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-08.jpg"
+     }
+    },
+    {
+     "zone": "Campaign: Duck Hunt",
+     "text": "- After entering the Dangerous Deserts world, choose \"Kooky's Canyons\" level.\n- Choose \"Duck Hunt\". There is no need to finish this level, just check the message at the beginning of it.",
+     "extra": [],
+     "strip": {
+      "h": 1350,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-09.jpg"
+     }
+    },
+    {
+     "zone": "Race: Matchmaking",
+     "text": "- Return to the main menu, choose the \"Race\" menu.\n- Make a team, press \"Start\".\n- Choose \"Matchmaking\", then return to the previous screen.\n- To check the \"Leave Party\" text, choose \"Matchmaking\" again, start any level, press Esc (or \"Start\" if you use the controller) button to get to the Pause menu.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-10.jpg"
+     }
+    },
+    {
+     "zone": "Race: Private Race",
+     "text": "- Return to the main menu, choose the \"Race\" menu.\n- Choose \"Private Race\", browse through the tracks (don't miss out the Random Track description, it's hiding amongst \"Coming Soon\" tracks).\n- Choose any locked level, press any keyboard button (the icon of the \"Select\" button should change from \"A\" letter to a white rectangle).\n- Choose the \"Kooky's Canyons\" track. There is no need to finish this level, just check the message at the beginning of it.",
+     "extra": [],
+     "strip": {
+      "h": 2025,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 675,
+        "h": 675,
+        "w": 1200
+       },
+       {
+        "y": 1350,
+        "h": 675,
+        "w": 1200
+       }
+      ],
+      "file": "img/lqa/03-fling-to-the-finish-11.jpg"
+     }
+    },
+    {
+     "zone": "Please go to the next tab and check the texts we didn't manage to find in the game",
+     "text": "",
+     "extra": [],
+     "strip": null
+    }
+   ]
+  },
+  {
+   "title": "Sliding Seas",
+   "id": "sliding-seas",
+   "intro": [],
+   "zones": [
+    {
+     "zone": "Starting Screens",
+     "text": "1. Check the loading screen.\n2. Check the name of the game.\n3. Check the starting screen.\n4. Open the language window, check it. and choose your language there (if needed).",
+     "extra": [],
+     "strip": {
+      "h": 6144,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-01.jpg"
+     }
+    },
+    {
+     "zone": "Introduction Level",
+     "text": "Follow the tutorial, check the text.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-02.jpg"
+     }
+    },
+    {
+     "zone": "Settings",
+     "text": "When you get the chance, check the Settings:\n1. Check the text here.\n2. Tap on the \"Save your progress\" button, connect to Google Play, and check the \"Connected\" text.\n3. Check Credits.\n4. Tap on \"Reset progress\" => Then, if you just started the game, tap \"Reset\" (or do it at the end of the testing in case you're afraid to lose your current progress now).",
+     "extra": [],
+     "strip": {
+      "h": 8192,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-03.jpg"
+     }
+    },
+    {
+     "zone": "Cheats & Match 3 Tutorials",
+     "text": "After the introduction level, there will be a “Tester Access” button above the play button that will give you access to a test menu.\nThis will allow you to skip ahead to all the major Match 3 tutorials in the game.\nCheck these tutorials. It's recommended to go through them in order.\n\nNote: You'll still need to play the non-tutorial levels (21 levels should be enough for testing) to get the tutorials / new windows on the island.\nYou can use the \"Add 100000 Diamonds\" cheat to make your life a bit easier.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-04.jpg"
+     }
+    },
+    {
+     "zone": "Island Tutorials",
+     "text": "1. After finishing some levels you'll get the different tutorial texts/windows (for decorations, buildings, etc).\n2. Also, pay attention if there is any floating text after finishing the levels.",
+     "extra": [],
+     "strip": {
+      "h": 10240,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-05.jpg"
+     }
+    },
+    {
+     "zone": "VIP Window",
+     "text": "- Check the VIP window.\n- It'll be useful to come back here each time you get a new VIP to check their name here.",
+     "extra": [],
+     "strip": {
+      "h": 4096,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-06.jpg"
+     }
+    },
+    {
+     "zone": "\"Please Rate Us!\" Window",
+     "text": "Approximately after level 17, you'll get the \"Please Rate Us\" window. Check it.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-07.jpg"
+     }
+    },
+    {
+     "zone": "Levels, Floating Text",
+     "text": "1. Play the levels, pay extra attention to the floating text when you make a combination, it disappears really fast.\n2. Also, tap on the boosters while they are still locked (and also, after they'll be unlocked), and check the description.",
+     "extra": [],
+     "strip": {
+      "h": 12288,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 10240,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-08.jpg"
+     }
+    },
+    {
+     "zone": "Match 3, Levels",
+     "text": "1. Don't forget to check briefings and debriefings of the quests.\n2. Quit the level.\n3. After quitting the level, tap on the heart area on the island screen.\n4. Spend all your lives, tap on the \"Heart\" area on the island screen.\n5. Start the hard level (i.e. level 21), pay attention to the \"hard level\" text.",
+     "extra": [],
+     "strip": {
+      "h": 16384,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 10240,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 12288,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 14336,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-09.jpg"
+     }
+    },
+    {
+     "zone": "Match 3, Level Lost",
+     "text": "1. Playing the level let one survivor stay in the water until they start to drown.\n2. Let them drown.\n3. Check all the text on the way.",
+     "extra": [],
+     "strip": {
+      "h": 8192,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-10.jpg"
+     }
+    },
+    {
+     "zone": "Not Enough Diamonds",
+     "text": "Try to buy something that costs diamonds (i.e. Refill lives, Swap the buildings), when you don't have enough of them.",
+     "extra": [],
+     "strip": {
+      "h": 2048,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-11.jpg"
+     }
+    },
+    {
+     "zone": "Shop",
+     "text": "When the Diamond Trader arrives (around level 21), check the Shop:\n1. At each item, tap on the button with the price (don't buy anything, just check the name of the item).\n2. Check the \"Available for\" text in the Diamond Trader area.\n2. Scroll down the main window.\n3. At the bottom of the list, find and tap on the More Offers button => Two more offers will appear, check them too.\n4. Tap on the Diamonds Safe button, check the window, and tap Submit.",
+     "extra": [],
+     "strip": {
+      "h": 12288,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 8192,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 10240,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-12.jpg"
+     }
+    },
+    {
+     "zone": "Island, Decorations & Buildings",
+     "text": "1. Each time you're getting a new decoration/building, tap on it on the island screen and check its name.\n2. Check once all the other text you can find here.",
+     "extra": [],
+     "strip": {
+      "h": 8192,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 2048,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 4096,
+        "h": 2048,
+        "w": 922
+       },
+       {
+        "y": 6144,
+        "h": 2048,
+        "w": 922
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-13.jpg"
+     }
+    },
+    {
+     "zone": "Additional Window",
+     "text": "Also, check this window (you probably won't see it in the game, so just check the screenshot with your language).",
+     "extra": [],
+     "strip": {
+      "h": 1114,
+      "tiles": [
+       {
+        "y": 0,
+        "h": 558,
+        "w": 433
+       },
+       {
+        "y": 558,
+        "h": 556,
+        "w": 430
+       }
+      ],
+      "file": "img/lqa/04-sliding-seas-14.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

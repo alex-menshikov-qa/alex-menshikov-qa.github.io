@@ -1,0 +1,204 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bugs I Found as a Player</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap"><style>
+/* Layout: mission dossier. One sky behind the header (day: twin suns, night: stars), one blue taken from the stand; cards only for things you can open. */
+:root{
+  --bg:#eef3fa; --surface:#ffffff; --sunk:#e6edf6; --line:#d3dde9;
+  --fg:#16202c; --muted:#56667a; --accent:#1d5fbf; --accent-ink:#ffffff;
+  --hero-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22720%22%20height%3D%22460%22%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2264%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2236%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2256%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M300%20330%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22/%3E%3Cpath%20d%3D%22M380%20350%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22%20opacity%3D%22.6%22/%3E%3C/svg%3E"); --hero-size:720px 460px; --hero-repeat:no-repeat; --hero-pos:right 0 top 0;
+  --orbit:#bccce3; --planet:#dbe5f2;
+  --pass:#1f7a45; --pass-bg:#e3f3ea; --fail:#b42318; --fail-bg:#fbe7e5; --skip:#5f6b78; --skip-bg:#eceff3;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#9aa5b1;
+  --display:"Chakra Petch",ui-sans-serif,system-ui,sans-serif;
+  --body:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#070d1a; --surface:#101a2a; --sunk:#0c1524; --line:#22324a;
+  --fg:#e4eaf1; --muted:#90a2b8; --accent:#7cc4ff; --accent-ink:#08131f;
+  --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
+  --orbit:#2b3d55; --planet:#1b2a3d;
+  --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#070d1a; --surface:#101a2a; --sunk:#0c1524; --line:#22324a;
+  --fg:#e4eaf1; --muted:#90a2b8; --accent:#7cc4ff; --accent-ink:#08131f;
+  --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
+  --orbit:#2b3d55; --planet:#1b2a3d;
+  --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
+  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
+div.sky{min-height:100vh;background-color:var(--bg);background-image:linear-gradient(to bottom,transparent 0,transparent 240px,var(--bg) 470px),var(--hero-art);background-size:100% 100%,var(--hero-size);background-repeat:no-repeat,var(--hero-repeat);background-position:0 0,var(--hero-pos)}
+.casehead{position:relative}
+.casehead svg.orbits{position:absolute;right:0;top:-10px;width:300px;height:180px;pointer-events:none}
+.casehead svg.orbits ellipse{fill:none;stroke:var(--orbit)}
+@media (max-width:820px){.casehead svg.orbits{display:none}}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mock{font:13px/1.4 var(--mono);color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:8px 12px;margin-bottom:28px}
+.crumbs{font:13px var(--mono);color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.crumbs a{color:var(--muted)}
+.eyebrow{font:600 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;line-height:1.15;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:600;letter-spacing:.01em}
+h2{font-size:24px;font-weight:600;margin-bottom:16px}
+h3{font-size:18px;font-weight:600}
+.lead{font-size:18px;color:var(--muted);max-width:62ch;margin:12px 0 0}
+section{margin-top:52px}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stat{display:flex;align-items:baseline;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.stat b{font:600 22px var(--display);font-variant-numeric:tabular-nums}
+.stat span{font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.foot{margin-top:64px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;font-style:italic}
+
+.about{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.about article{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px 20px;min-width:0}
+.about .k{font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.about p{margin:0}
+.about ul{margin:10px 0 0;padding-left:18px}
+.about li{margin-top:6px}
+.about .wide{grid-column:1/-1}
+@media (max-width:680px){.about{grid-template-columns:minmax(0,1fr)}}
+.bars{display:grid;gap:14px;max-width:760px}
+.barrow{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:center}
+.barrow .env{font-size:14px;color:var(--muted)}
+.barrow .env b{display:block;color:var(--fg);font-weight:600}
+.bar{display:flex;height:34px;border-radius:6px;overflow:hidden;font:600 13px var(--mono);color:#fff}
+.bar i{display:flex;align-items:center;justify-content:center;font-style:normal;min-width:22px}
+.bar .p{background:var(--bar-pass)} .bar .f{background:var(--bar-fail)} .bar .s{background:var(--bar-skip)}
+@media (max-width:560px){.barrow{grid-template-columns:minmax(0,1fr)}}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:4px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+.note{color:var(--muted);font-size:15px;max-width:72ch;margin-top:16px}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.toolbar button{font:600 13px var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer}
+.toolbar button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+details.sec{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:10px;overflow:hidden}
+details.sec>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 18px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary::before{content:"";width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s}
+details.sec[open]>summary::before{transform:rotate(45deg)}
+details.sec>summary h3{font-size:17px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.chip{font:600 12px var(--mono);padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip.n{background:var(--sunk);color:var(--muted)}
+.chip.fail{background:var(--fail-bg);color:var(--fail)} .chip.skip{background:var(--skip-bg);color:var(--skip)}
+.tbl{overflow-x:auto;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
+th{font:600 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 14px;background:var(--sunk)}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+td.num{font:13px var(--mono);color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+td.st,td.bugs{white-space:nowrap}
+tr.has-fail td{background:color-mix(in srgb,var(--fail-bg) 45%,transparent)}
+.pill{display:inline-block;font:600 12px var(--mono);padding:2px 8px;border-radius:999px}
+.pill.pass{color:var(--pass);background:var(--pass-bg)} .pill.fail{color:var(--fail);background:var(--fail-bg)} .pill.skip{color:var(--skip);background:var(--skip-bg)}
+a.bug{font:600 13px var(--mono);white-space:nowrap}
+td.bugs a+a{margin-left:8px}
+@media (prefers-reduced-motion:reduce){details.sec>summary::before{transition:none}}
+</style><style>
+:root{--p-blocker:#7a1020;--p-critical:#c4321f;--p-high:#c76a10;--p-medium:#a07a10;--p-low:#3f6fb0;--p-trivial:#6b7886}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}}
+:root[data-theme="dark"]{--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}
+.filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0;display:grid;gap:10px;border-bottom:1px solid var(--line)}
+.frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.frow .lbl{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:4px;min-width:64px}
+.fbtn{font:600 13px var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.fbtn .c{font:12px var(--mono);color:var(--muted)}
+.fbtn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.fbtn[aria-pressed="true"] .c{color:inherit;opacity:.8}
+.fbtn .pd{width:8px;height:8px;border-radius:50%;background:var(--pc)}
+.search{flex:1 1 220px;min-width:0;font:15px var(--body);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 12px}
+.search:focus{outline:2px solid var(--accent);outline-offset:1px}
+.shown{font:13px var(--mono);color:var(--muted);margin-left:auto}
+.group{margin-top:34px}
+.group>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:12px}
+.group>header h2{margin:0}
+.group>header .from{color:var(--muted);font-size:14px}
+details.rep{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;overflow:hidden;scroll-margin-top:170px}
+details.rep[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+details.rep>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:8px 62px 84px minmax(0,1fr);gap:12px;align-items:baseline;padding:13px 16px}
+details.rep>summary::-webkit-details-marker{display:none}
+details.rep>summary::before{content:"";align-self:center;width:8px;height:8px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(-45deg);transition:transform .15s}
+details.rep[open]>summary::before{transform:rotate(45deg)}
+.sid{font:600 13px var(--mono);color:var(--muted);white-space:nowrap}
+.stitle{font-weight:600;min-width:0}
+.stitle code,.rbody code{font:13px var(--mono);background:var(--sunk);padding:1px 5px;border-radius:4px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.prio{display:inline-flex;align-items:center;gap:6px;font:600 12px var(--mono);color:var(--pc);white-space:nowrap}
+.prio::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--pc)}
+.onstand{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-radius:999px;padding:2px 8px;white-space:nowrap}
+@media (max-width:640px){details.rep>summary{grid-template-columns:8px auto minmax(0,1fr);row-gap:4px}.stitle{grid-column:2/-1}}
+@media (max-width:760px){.filters{position:static}}
+.rbody{border-top:1px solid var(--line);padding:16px 20px 20px;display:grid;gap:4px}
+.rmeta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 16px;font-size:14px;margin-bottom:10px}
+.rmeta dt{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.rmeta dd{margin:0}
+.stand{font-size:14px;border-radius:8px;padding:8px 12px;background:var(--sunk);margin-bottom:6px}
+.stand code{font:12.5px var(--mono)}
+.rbody p{margin:6px 0}
+.rbody ol,.rbody ul{margin:4px 0 8px;padding-left:22px}
+.rbody pre{background:var(--sunk);border-radius:8px;padding:10px 14px;overflow-x:auto;margin:6px 0}
+.rbody pre code{background:none;padding:0;font-size:13px}
+.rbody figure{margin:10px 0 0}
+.rbody figure img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.rbody figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.att-orig{color:var(--muted)}
+.att-orig strong{color:var(--fg)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+@media (prefers-reduced-motion:reduce){details.rep>summary::before{transition:none}}
+</style><style>
+.rbody figure.vid{max-width:720px;margin:0 0 16px}
+.rep summary{grid-template-columns:18px auto auto minmax(0,1fr)!important;column-gap:14px!important}
+.rbody figure.vid video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#000}
+.rbody figure.vid figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.spd{display:inline-flex;gap:4px}
+.spd button{font:600 12px var(--mono);color:var(--fg);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 9px;cursor:pointer}
+.spd button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.rgame{font:12px var(--mono);color:var(--muted);margin-left:auto;white-space:nowrap}
+</style></head><body><div class="wrap">
+<nav class="crumbs"><a href="index.html">Alexander Menshikov</a><span>/</span><span>Game testing</span><span>/</span><span>Bugs I found as a player</span></nav>
+<header class="casehead"><svg class="orbits" viewBox="0 0 300 180" aria-hidden="true"><ellipse cx="170" cy="85" rx="125" ry="48" transform="rotate(-12 170 85)" stroke-width="1"/><ellipse cx="170" cy="85" rx="80" ry="30" transform="rotate(-12 170 85)" stroke-width="1" stroke-dasharray="3 6"/><circle cx="170" cy="85" r="10" fill="var(--planet)"/><circle cx="52" cy="112" r="4" fill="var(--accent)"/></svg>
+<div class="eyebrow">Game testing · Released games</div><h1 style="margin-top:10px">Bugs I Found as a Player</h1>
+<p class="lead">Bugs I ran into while playing released games, for fun and not on a task. I recorded them when they happened and wrote the reports later.</p></header>
+<section class="group" aria-label="Reports"><details class="rep" id="homescapes-cube" open><summary><span class="sid">Homescapes</span><span class="prio" style="--pc:var(--p-low)">Minor</span><span class="stitle">Level 7423: after a bomb blast, a puzzle piece turns into an unknown blank tile and disappears in the closed refrigerator</span></summary><div class="rbody"><dl class="rmeta"><dt>Game</dt><dd>Homescapes (Playrix)</dd><dt>Severity</dt><dd>Minor</dd><dt>Reproducibility</dt><dd>100 %</dd><dt>Environment</dt><dd>Android, Redmi Note 10 Pro; game version not recorded. August 2022.</dd></dl><p><strong>Steps to reproduce</strong></p><ol><li>Start level 7423.</li><li>Move the bomb up so that it explodes next to the puzzle pieces.</li></ol><p><strong>Actual result.</strong></p><p>After the explosion, one of the puzzle pieces turns into a blank white tile that does not exist in the game. The tile flies down to the closed refrigerator and disappears in it.</p><p><strong>Expected result.</strong></p><p>Puzzle pieces stay puzzle pieces; no tiles that are not part of the game appear on the board.</p><p><strong>Attachments.</strong></p><figure class="vid"><video src="video/player/homescapes-cube.mp4" poster="video/player/homescapes-cube.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>Watch the top middle of the board at 0:03–0:06 (black bars of the screen recording trimmed)</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure></div></details><details class="rep" id="homescapes-dialogue" open><summary><span class="sid">Homescapes</span><span class="prio" style="--pc:var(--p-high)">Major</span><span class="stitle">Dialogues: the first line is not shown; the characters gesture as if talking, but no speech bubble appears</span></summary><div class="rbody"><dl class="rmeta"><dt>Game</dt><dd>Homescapes (Playrix)</dd><dt>Severity</dt><dd>Major</dd><dt>Reproducibility</dt><dd>Intermittent: it used to happen in every dialogue, now less often</dd><dt>Environment</dt><dd>Android, Redmi Note 14 Pro+ 5G; Russian UI; game version not recorded. July 2026.</dd></dl><p><strong>Steps to reproduce</strong></p><ol><li>Complete a task that starts a dialogue between characters (in the recordings: “Fix the floor” and “Finish the flower shelf”, Day 2; “Place the glass table”, Day 1).</li><li>Watch the dialogue that starts after the task animation.</li></ol><p><strong>Actual result.</strong></p><p>The characters face each other and gesture as if talking, but no speech bubble appears for as long as the missing line would be shown (one to three seconds in the recordings). The first bubble shown is already a reply (“Ричард, это же только основа — нужно сделать чистовой пол.”, “Дизайн — не хобби! Это важная часть профессии дворецкого.”). The first line of the dialogue is never shown, so the player misses part of the story.</p><p><strong>Expected result.</strong></p><p>Every line of the dialogue is shown in a speech bubble, starting with the first one.</p><p><strong>Attachments.</strong></p><figure class="vid"><video src="video/player/homescapes-dialogue-1.mp4" poster="video/player/homescapes-dialogue-1.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>After “Fix the floor”: no bubble at 0:03–0:06, then the reply</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure><figure class="vid"><video src="video/player/homescapes-dialogue-2.mp4" poster="video/player/homescapes-dialogue-2.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>After “Finish the flower shelf”: no bubble at 0:02–0:06, then the reply</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure><figure class="vid"><video src="video/player/homescapes-dialogue-3.mp4" poster="video/player/homescapes-dialogue-3.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>After “Place the glass table”: no bubble at 0:06–0:07, then the next line</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure></div></details><details class="rep" id="homescapes-team-reward" open><summary><span class="sid">Homescapes</span><span class="prio" style="--pc:var(--p-high)">Major</span><span class="stitle">Team Competition event: after the event ends, tapping “Get” does nothing and the reward is not given</span></summary><div class="rbody"><dl class="rmeta"><dt>Game</dt><dd>Homescapes (Playrix)</dd><dt>Severity</dt><dd>Major</dd><dt>Reproducibility</dt><dd>Once: 1 time, on 1 event</dd><dt>Environment</dt><dd>Android, Redmi Note 14 Pro+ 5G; Russian UI; game version not recorded. August 2026.</dd></dl><p><strong>Steps to reproduce</strong></p><ol><li>Take part in the Team Competition event with your team until the event ends.</li><li>Open the event window: it shows “Finished”, the team&#x27;s place and its reward (in the recording: 2nd place, 1,500 coins).</li><li>Tap “Get”.</li></ol><p><strong>Actual result.</strong></p><p>Nothing happens: the window does not change and the reward is not given.</p><p><strong>Expected result.</strong></p><p>The reward for the team&#x27;s place is given to the player and the event window can be closed.</p><p><strong>Attachments.</strong></p><figure class="vid"><video src="video/player/homescapes-team-reward.mp4" poster="video/player/homescapes-team-reward.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>The “Get” button does nothing on either tab. Names of other players and teams are blurred</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure></div></details><details class="rep" id="homescapes-next-object" open><summary><span class="sid">Homescapes</span><span class="prio" style="--pc:var(--p-low)">Minor</span><span class="stitle">Clearing objects with energy: after an object is cleared, the action bubble on the next object does not become active until the player taps the floor</span></summary><div class="rbody"><dl class="rmeta"><dt>Game</dt><dd>Homescapes (Playrix)</dd><dt>Severity</dt><dd>Minor</dd><dt>Reproducibility</dt><dd>Every time in the recording (3 of 3 objects)</dd><dt>Environment</dt><dd>Android, Redmi Note 14 Pro+ 5G; Russian UI; game version not recorded. August 2026.</dd></dl><p><strong>Steps to reproduce</strong></p><ol><li>Go to an area where objects are cleared with energy (in the recording: boxes in a corridor).</li><li>Tap the action bubble on an object to clear it.</li><li>Try to clear the next object by tapping its bubble.</li></ol><p><strong>Actual result.</strong></p><p>After the object is cleared, the bubble on the next object stays inactive (grey). To clear it, the player first has to tap the floor so the character steps towards the object; only then the bubble becomes active (white) and can be tapped. In the recording this happens after every cleared object.</p><p><strong>Expected result.</strong></p><p>As soon as an object is cleared, the bubble on the next object becomes active, so one tap on it is enough to clear it.</p><p><strong>Attachments.</strong></p><figure class="vid"><video src="video/player/homescapes-next-object.mp4" poster="video/player/homescapes-next-object.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>Grey bubble: inactive, white: active. After each cleared box the next bubble stays grey until a tap on the floor</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure></div></details><details class="rep" id="homescapes-loupe" open><summary><span class="sid">Homescapes</span><span class="prio" style="--pc:var(--p-low)">Minor</span><span class="stitle">Event window: tapping the magnifier on a task only closes the window; the next object is not highlighted and the camera does not move to it</span></summary><div class="rbody"><dl class="rmeta"><dt>Game</dt><dd>Homescapes (Playrix)</dd><dt>Severity</dt><dd>Minor</dd><dt>Reproducibility</dt><dd>100 % over several days</dd><dt>Environment</dt><dd>Android, Redmi Note 14 Pro+ 5G; Russian UI; game version not recorded. August 2026.</dd></dl><p><strong>Steps to reproduce</strong></p><ol><li>Open the event window (in the recording: Chapter 1/4, task “Defuse the bomb”).</li><li>Tap the magnifier icon on the task.</li></ol><p><strong>Actual result.</strong></p><p>The event window closes and nothing else happens: the next object for the task is not highlighted, no path to it is shown and the camera stays where it was. The player has to look for the object on their own.</p><p><strong>Expected result.</strong></p><p>The event window closes, the action bubble on the next object for the task is highlighted, and if the object is off-screen, the path to it is shown and the camera moves to it.</p><p><strong>Attachments.</strong></p><figure class="vid"><video src="video/player/homescapes-loupe.mp4" poster="video/player/homescapes-loupe.jpg" controls loop muted playsinline preload="metadata"></video><figcaption><span>Taps on the magnifier at 0:07, 0:10 and 0:16. After the tap at 0:10, I found the next object and tapped it myself</span><span class="spd" role="group" aria-label="Playback speed"><button type="button" data-r="0.25">0.25×</button><button type="button" data-r="0.5">0.5×</button><button type="button" data-r="1" aria-pressed="true">1×</button></span></figcaption></figure></div></details></section>
+<p class="foot">More reports will be added as I dig them out of my recordings.</p>
+</div>
+<script>
+document.querySelectorAll('.spd').forEach(function(g){var v=g.closest('figure').querySelector('video');
+  g.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){v.playbackRate=+b.dataset.r;
+    g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});});});});
+</script><!--topbar--><style>
+.tbar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);
+  border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .18s ease;visibility:hidden}
+.tbar.on{transform:none;visibility:visible}
+.tbar .in{max-width:1080px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;
+  font:13px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden}
+.tbar a{color:var(--muted);text-decoration:none}
+.tbar a:hover{color:var(--accent)}
+.tbar .home{font-weight:600}
+.tbar b{font:600 14px var(--display);color:var(--fg);overflow:hidden;text-overflow:ellipsis;min-width:0}
+.tbar .mid{overflow:hidden;text-overflow:ellipsis;min-width:0;flex-shrink:1}
+body.tb-on .navbar,body.tb-on .filters{top:var(--tbh,40px)!important;box-shadow:0 -24px 0 var(--bg)}  /* while scrolling the sticky bar can trail the fixed one by a few px: paint the seam */
+body.tb-on .zbody>.sw{top:calc(var(--navh,60px) + var(--tbh,40px) + 16px)!important}
+@media (max-width:760px){.tbar .mid{display:none}}
+@media (prefers-reduced-motion:reduce){.tbar{transition:none}}
+</style>
+<script>
+(function(){
+  var cr=document.querySelector('nav.crumbs'), h1=document.querySelector('h1'); if(!cr||!h1) return;
+  var links=[].slice.call(cr.children).filter(function(x){return x.tagName==='A'||(x.tagName==='SPAN'&&x.textContent.trim()!=='/');});
+  var home=links.shift(), mid=links.slice(0,-1).map(function(x){return x.textContent.trim();});
+  var bar=document.createElement('div'); bar.className='tbar'; bar.setAttribute('aria-hidden','true');
+  bar.innerHTML='<div class="in"><a class="home" href="'+home.getAttribute('href')+'" tabindex="-1">← '+home.textContent.trim()+'</a>'
+    +(mid.length?'<span class="mid">/ '+mid.join(' / ')+'</span>':'')+'<span>/</span><b></b></div>';
+  bar.querySelector('b').textContent=h1.textContent.trim();
+  document.body.appendChild(bar);
+  function h(){document.documentElement.style.setProperty('--tbh',bar.offsetHeight+'px');}
+  h(); window.addEventListener('resize',h);
+  if(window.ResizeObserver) new ResizeObserver(h).observe(bar);          // the font arrives later and makes the bar taller
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(h);
+  new IntersectionObserver(function(e){var on=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;
+    bar.classList.toggle('on',on); document.body.classList.toggle('tb-on',on);}).observe(h1);
+})();
+</script></body></html>
