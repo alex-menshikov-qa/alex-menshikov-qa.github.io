@@ -10,4 +10,4 @@ It shows how I work: a [test stand](https://github.com/alex-menshikov-qa/space-s
 - `gen/`: scripts that build some of the pages, see [gen/README.md](gen/README.md).
 - `.github/workflows/pages.yml`: on every pull request, checks that each local link and `#anchor` resolves; on `main`, also publishes `site/` to GitHub Pages.
 
-The pages and the scripts were built with Claude (Anthropic); the content, the test documentation and the bug reports are mine.
+The pages, the page generators in `gen/` and the CI workflow were built with Claude (Anthropic); the content, the test documentation and the bug reports are mine.
