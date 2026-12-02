@@ -25,10 +25,23 @@ jobs:
       - name: Every local link and #anchor resolves
         run: python3 gen/check_links.py site
 
-  deploy:
-    name: Publish to GitHub Pages
+  # The site is packed in its own job and published in the next one: an artifact is only
+  # guaranteed to be visible after the job that uploaded it has finished. With upload and
+  # deploy in one job, deploy-pages sometimes found 0 artifacts (2 December 2026).
+  build:
+    name: Pack the site
     needs: check
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    name: Publish to GitHub Pages
+    needs: build
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -37,9 +50,5 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/upload-pages-artifact@v5
-        with:
-          path: site
       - id: deployment
         uses: actions/deploy-pages@v5
