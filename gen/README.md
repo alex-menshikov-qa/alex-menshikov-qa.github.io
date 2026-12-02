@@ -15,5 +15,5 @@ Pages built from another page's styles: `bug-reports` takes them from `check-lis
 Helpers:
 
 - `topbar.py`: the thin bar that appears at the top of an inner page once its title scrolls away. The generators add it themselves; for a hand-edited page: `python3 gen/topbar.py site/<page>.html`.
-- `meta.py`: description, link preview, favicon and canonical address in every page's `<head>`. Run last: `python3 gen/meta.py site/*.html`.
+- `meta.py`: description, link preview, favicon, canonical address and the easter eggs script (`site/egg.js`) in every page's `<head>`. Run last: `python3 gen/meta.py site/*.html`.
 - `check_links.py`: every local link and `#anchor` resolves: `python3 gen/check_links.py site`. CI runs it on every pull request.

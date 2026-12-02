@@ -1,4 +1,5 @@
-"""Head tags for every page: description, link preview (Open Graph), favicon, canonical address.
+"""Head tags for every page: description, link preview (Open Graph), favicon, canonical address,
+and the easter eggs script (egg.js).
 The description is the page's own lead paragraph (the first <p> after the <h1>), cut to about 200 characters.
 Idempotent: the block sits between <!--meta--> and <!--/meta--> right after <title> and is rebuilt on every run.
 Run it last, after any generator: python3 gen/meta.py site/*.html
@@ -45,6 +46,7 @@ def apply(page, name):
         '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',
         '<meta name="twitter:card" content="summary_large_image">',
         '<link rel="icon" href="/favicon.svg" type="image/svg+xml">',
+        '<script src="/egg.js" defer></script>',
     ]
     if name != "404.html":
         tags += [f'<meta property="og:url" content="{url}">', f'<link rel="canonical" href="{url}">']

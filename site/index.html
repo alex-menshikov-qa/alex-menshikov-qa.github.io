@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Alexander Menshikov QA</title><!--meta--><meta name="description" content="Senior QA Engineer with 10+ years in game QA, functional and localization. This site shows how I work: a test stand I designed, the automated tests I wrote for it, and the manual test documentation…"><meta property="og:type" content="website"><meta property="og:site_name" content="Alexander Menshikov QA"><meta property="og:title" content="Alexander Menshikov QA"><meta property="og:description" content="Senior QA Engineer with 10+ years in game QA, functional and localization. This site shows how I work: a test stand I designed, the automated tests I wrote for it, and the manual test documentation…"><meta property="og:image" content="https://alex-menshikov-qa.github.io/thumb.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta property="og:url" content="https://alex-menshikov-qa.github.io/"><link rel="canonical" href="https://alex-menshikov-qa.github.io/"><!--/meta-->
+<title>Alexander Menshikov QA</title><!--meta--><meta name="description" content="Senior QA Engineer with 10+ years in game QA, functional and localization. This site shows how I work: a test stand I designed, the automated tests I wrote for it, and the manual test documentation…"><meta property="og:type" content="website"><meta property="og:site_name" content="Alexander Menshikov QA"><meta property="og:title" content="Alexander Menshikov QA"><meta property="og:description" content="Senior QA Engineer with 10+ years in game QA, functional and localization. This site shows how I work: a test stand I designed, the automated tests I wrote for it, and the manual test documentation…"><meta property="og:image" content="https://alex-menshikov-qa.github.io/thumb.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script src="/egg.js" defer></script><meta property="og:url" content="https://alex-menshikov-qa.github.io/"><link rel="canonical" href="https://alex-menshikov-qa.github.io/"><!--/meta-->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
 <style>
 /* Layout: mission dossier. One sky behind the header (day: twin suns, night: stars), one blue taken from the stand; cards only for things you can open. */
@@ -121,6 +121,7 @@ dialog.lb img{display:block;max-width:100%;max-height:calc(96vh - 64px);margin:0
 .edu ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:16px;color:var(--muted)}
 .edu b{color:var(--fg);font-weight:600}
 @media (max-width:820px){.about-me .am{grid-template-columns:minmax(0,1fr)}.am-photo{max-width:260px}.am-cols{grid-template-columns:minmax(0,1fr);gap:8px}}
+.egg-hint{margin:8px 0 0;font:12px var(--mono);color:var(--muted);opacity:.6}.egg-tap{display:none;font:inherit;color:inherit;background:none;border:0;padding:6px 0;cursor:pointer;touch-action:manipulation}@media (pointer:coarse){.egg-keys{display:none}.egg-tap{display:inline}}
 </style>
 <style>img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <div class="sky"><div class="wrap">
@@ -200,6 +201,7 @@ dialog.lb img{display:block;max-width:100%;max-height:calc(96vh - 64px);margin:0
 </section>
 
 <p class="foot">Space Shuttle Inc is a fictional product I built my QA portfolio around.</p>
+<p class="egg-hint"><span class="egg-keys">↑↑↓↓←→←→BA</span><button class="egg-tap" type="button" data-egg-tap aria-label="Tap five times">🚀 ×5</button></p>
 </div></div>
 <dialog class="lb" id="lb" aria-label="Credits screenshot"><img alt=""><div class="lbbar"><div class="t"><b></b><span></span></div><button type="button" data-d="-1" aria-label="Previous">←</button><button type="button" data-d="1" aria-label="Next">→</button><button type="button" data-x aria-label="Close">Close</button></div></dialog>
 <script>
