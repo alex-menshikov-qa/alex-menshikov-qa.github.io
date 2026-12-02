@@ -8,6 +8,6 @@ It shows how I work: a [test stand](https://github.com/alex-menshikov-qa/space-s
 
 - `site/`: the site itself, static HTML. Only this folder is published.
 - `gen/`: scripts that build some of the pages, see [gen/README.md](gen/README.md).
-- `.github/workflows/pages.yml`: on every pull request, checks that each local link and `#anchor` resolves; on `main`, also publishes `site/` to GitHub Pages.
+- `.github/workflows/pages.yml`: on every pull request, checks that each local link and `#anchor` resolves; on `main`, also packs `site/` and publishes it to GitHub Pages.
 
 The pages, the page generators in `gen/` and the CI workflow were built with Claude (Anthropic); the content, the test documentation and the bug reports are mine.
