@@ -1,4 +1,5 @@
-"""Check every local link on the site: the file exists, and the #anchor exists in it.
+"""Check every local link on the site (href, src, poster and the guides' data-bg strips):
+the file exists, and the #anchor exists in it.
 External links (http, mailto) are not fetched. Exit code 1 if anything is broken.
 Usage: python3 gen/check_links.py site
 """
@@ -9,7 +10,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 SITE = pathlib.Path(sys.argv[1]).resolve()
-ATTR = re.compile(r'\b(?:href|src|poster)="([^"]*)"')
+ATTR = re.compile(r'\b(?:href|src|poster|data-bg)="([^"]*)"')
 IDS = re.compile(r'\bid="([^"]+)"')
 SKIP = ("http:", "https:", "mailto:", "data:", "javascript:", "tel:")
 

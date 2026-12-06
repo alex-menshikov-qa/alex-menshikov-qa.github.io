@@ -202,7 +202,7 @@ LB = ('<dialog class="lb" id="lb" aria-label="Screenshot"><div class="lbimg" rol
       '<div class="lbbar"><div class="t"></div><span class="n"></span><button type="button" data-d="-1" aria-label="Previous">←</button>'
       '<button type="button" data-d="1" aria-label="Next">→</button><button type="button" data-x aria-label="Close">Close</button></div></dialog>')
 
-src = (SITE / "bug-reports.html").read_text(encoding="utf-8")
+src = strip((SITE / "bug-reports.html").read_text(encoding="utf-8"))
 STYLES = "".join(f"<style>{s}</style>" for s in re.findall(r"<style>(.*?)</style>", src, re.S))
 HEAD = src[: src.index("<style>")]
 

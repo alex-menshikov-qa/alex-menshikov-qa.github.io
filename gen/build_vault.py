@@ -22,7 +22,7 @@ GAMES = [  # (slug, game, studio, group)
  ('perfect-pencil','The Perfect Pencil','Studio Cima','Other studios'),
  ('end-of-abyss','End of Abyss','Section 9 Interactive AB','Other studios'),
 ]
-src = (site/'index.html').read_text()
+src = (site/'index.html').read_text(encoding='utf-8')
 head_css = src[src.index(':root{'):src.index('.hero{')]
 groups = []
 for g in GAMES:
@@ -86,5 +86,5 @@ dialog img{{display:block;max-width:100%;max-height:calc(96vh - 64px);margin:0 a
   document.addEventListener('keydown',function(e){{ if(!lb.open) return; var a=ok(); if(e.key==='ArrowRight') show(a[(cur+1)%a.length]); if(e.key==='ArrowLeft') show(a[(cur-1+a.length)%a.length]); }});
 }})();
 </script></body></html>'''
-(site/'vault.html').write_text(inject(page))
+(site/'vault.html').write_text(inject(page), encoding='utf-8')
 print('ok', len(GAMES))

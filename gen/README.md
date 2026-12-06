@@ -2,6 +2,8 @@
 
 The home page and the five case pages (`mind-map`, `field-validation`, `check-list-web`, `check-list-api`, `test-cases-mobile`) are edited by hand. The other pages are built by these scripts. Run them from the repository root, then always finish with `meta.py` and `check_links.py`.
 
+Python 3.10+ and two packages: `pip install markdown openpyxl` (`markdown` for `build_reports.py`, `openpyxl` for `build_poker.py` and `extract_guides.py`).
+
 | Page | Command | Source |
 |---|---|---|
 | `bug-reports.html` | `python3 gen/build_reports.py <stand repo> site` | `docs/bug-reports/*.md` and `docs/defects.md` of a [space-shuttle-qa-stand](https://github.com/alex-menshikov-qa/space-shuttle-qa-stand) clone; copies the screenshots to `site/img/` |
@@ -16,4 +18,4 @@ Helpers:
 
 - `topbar.py`: the thin bar that appears at the top of an inner page once its title scrolls away. The generators add it themselves; for a hand-edited page: `python3 gen/topbar.py site/<page>.html`.
 - `meta.py`: description, link preview, favicon, canonical address and the easter eggs script (`site/egg.js`) in every page's `<head>`. Run last: `python3 gen/meta.py site/*.html`.
-- `check_links.py`: every local link and `#anchor` resolves: `python3 gen/check_links.py site`. CI runs it on every pull request.
+- `check_links.py`: every local link, `#anchor` and screenshot strip (`data-bg`) resolves: `python3 gen/check_links.py site`. CI runs it on every pull request.
