@@ -10,13 +10,14 @@ REPORTS = [
     dict(
         id="homescapes-cube",
         game="Homescapes", studio="Playrix",
-        title="Level 7423: after a bomb blast, a puzzle piece turns into an unknown blank tile and disappears in the closed refrigerator",
+        title="Level 7423: puzzle pieces appear on a level with no puzzle goal; after a bomb blast, one turns into a blank tile and disappears in the closed refrigerator",
         severity="Minor", sevvar="--p-low",
         env="Android, Redmi Note 10 Pro; game version not recorded. August 2022.",
         steps=["Start level 7423.", "Move the bomb up so that it explodes next to the puzzle pieces."],
-        actual=("After the explosion, one of the puzzle pieces turns into a blank white tile that does not exist in the game. "
-                "The tile flies down to the closed refrigerator and disappears in it."),
-        expected="Puzzle pieces stay puzzle pieces; no tiles that are not part of the game appear on the board.",
+        actual=("There are puzzle pieces on the board, though the level has no puzzle mechanic: neither the level goals "
+                "nor the board have a puzzle for them. After the explosion, one of the pieces turns into a blank white tile "
+                "that does not exist in the game; the tile flies down to the closed refrigerator and disappears in it."),
+        expected="Level 7423 has no puzzle pieces: there is no puzzle among the level goals and no puzzle field on the board.",
         rep="100 %",
         videos=[("video/player/homescapes-cube", "Watch the top middle of the board at 0:03–0:06 (black bars of the screen recording trimmed)")],
     ),
