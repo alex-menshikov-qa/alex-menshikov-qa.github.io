@@ -91,7 +91,7 @@ STYLES = "".join(f"<style>{s}</style>" for s in re.findall(r"<style>(.*?)</style
 HEAD = re.sub(r"<title>.*?</title>", "<title>Bugs I Found as a Player</title>", src[: src.index("<style>")])
 EXTRA = """<style>
 .rbody figure.vid{max-width:720px;margin:0 0 16px}
-.rep summary{grid-template-columns:18px auto auto minmax(0,1fr)!important;column-gap:14px!important}
+@media (min-width:641px){details.rep>summary{grid-template-columns:18px auto auto minmax(0,1fr);column-gap:14px}}
 .rbody figure.vid video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:#000}
 .rbody figure.vid figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .spd{display:inline-flex;gap:4px}
@@ -130,6 +130,7 @@ page = f"""{HEAD}{STYLES}{EXTRA}</head><body><div class="wrap">
 document.querySelectorAll('.spd').forEach(function(g){{var v=g.closest('figure').querySelector('video');
   g.querySelectorAll('button').forEach(function(b){{b.addEventListener('click',function(){{v.playbackRate=+b.dataset.r;
     g.querySelectorAll('button').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}});}});}});}});
+document.querySelectorAll('details.rep').forEach(function(c){{c.addEventListener('toggle',function(){{if(!c.open) c.querySelectorAll('video').forEach(function(v){{v.pause();}});}});}});
 </script></body></html>"""
 (SITE / "player-bugs.html").write_text(inject(page), encoding="utf-8")
 print("player-bugs.html", len(REPORTS), "reports")

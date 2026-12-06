@@ -33,6 +33,7 @@
     '.egg-ship{position:fixed;left:0;top:0;z-index:2147483000;pointer-events:none;will-change:transform;transform-origin:110px 45px}' +
     '.egg-flame{transform-origin:36px 45px;animation:egg-flick .09s infinite alternate}' +
     '@keyframes egg-flick{from{transform:scaleX(.8)}to{transform:scaleX(1.15)}}' +
+    '@media (prefers-reduced-motion:reduce){.egg-flame{animation:none}}' +
     '.egg-trail{position:fixed;left:0;top:0;z-index:2147482999;pointer-events:none;width:100vw;height:100vh}' +
     '.egg-trail path{fill:none;stroke:' + accent + ';stroke-width:2;stroke-dasharray:2 10;stroke-linecap:round}';
   document.head.appendChild(css);

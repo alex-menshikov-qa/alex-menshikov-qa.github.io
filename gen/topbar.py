@@ -9,7 +9,7 @@ SNIPPET = MARK + r"""<style>
 .tbar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);
   border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .18s ease;visibility:hidden}
 .tbar.on{transform:none;visibility:visible}
-.tbar .in{max-width:1080px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;
+.tbar .in{max-width:1080px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;
   font:13px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden}
 .tbar a{color:var(--muted);text-decoration:none}
 .tbar a:hover{color:var(--accent)}

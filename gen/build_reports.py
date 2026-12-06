@@ -21,7 +21,7 @@ GH = "https://github.com/alex-menshikov-qa/space-shuttle-qa-stand"
 
 AREAS = [
     ("status", "web-order-status.md", "Order status page", "Check List Web", "check-list-web.html"),
-    ("form", "web-order-form.md", "Order form", "Mind Map and Field Validation", "mind-map.html"),
+    ("form", "web-order-form.md", "Order form", [("Mind Map", "mind-map.html"), ("Field Validation", "field-validation.html")], None),
     ("api", "api.md", "API", "Check List API", "check-list-api.html"),
     ("mobile", "mobile.md", "Mobile app", "Test Cases Mobile", "test-cases-mobile.html"),
 ]
@@ -132,7 +132,7 @@ head = re.sub(r"<title>.*?</title>", "<title>Bug Reports</title>", head)
 
 CSS = """
 <style>
-:root{--p-blocker:#7a1020;--p-critical:#c4321f;--p-high:#c76a10;--p-medium:#a07a10;--p-low:#3f6fb0;--p-trivial:#6b7886}
+:root{--p-blocker:#7a1020;--p-critical:#c4321f;--p-high:#a7590d;--p-medium:#89680d;--p-low:#3f6fb0;--p-trivial:#6b7886}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}}
 :root[data-theme="dark"]{--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}
 .filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0;display:grid;gap:10px;border-bottom:1px solid var(--line)}
@@ -206,11 +206,17 @@ def card(r):
             f'{stand}{r["body"]}</div></details>')
 
 
+def case_links(case, href):
+    """One case page, or several (the order form was tested with the mind map and field validation)."""
+    pairs = case if isinstance(case, list) else [(case, href)]
+    return " and ".join(f'<a href="{h}">{t}</a>' for t, h in pairs)
+
+
 groups = []
 for key, fname, area, case, case_href in AREAS:
     rs = sorted([r for r in reports if r["area"] == key], key=lambda r: r["n"])
     groups.append(f'<section class="group" data-group="{key}" aria-labelledby="g-{key}"><header><h2 id="g-{key}">{area}</h2>'
-                  f'<span class="from">{len(rs)} reports · found with <a href="{case_href}">{case}</a></span></header>'
+                  f'<span class="from">{len(rs)} reports · found with {case_links(case, case_href)}</span></header>'
                   + "".join(card(r) for r in rs) + "</section>")
 
 area_btns = '<button type="button" class="fbtn" data-f="area" data-v="" aria-pressed="true">All <span class="c">98</span></button>' + "".join(

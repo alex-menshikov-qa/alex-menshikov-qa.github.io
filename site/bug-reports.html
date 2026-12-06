@@ -7,7 +7,7 @@
   --hero-art:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22720%22%20height%3D%22460%22%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2264%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22150%22%20r%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2236%22%20fill%3D%22%23ffffff%22/%3E%3Ccircle%20cx%3D%22618%22%20cy%3D%22218%22%20r%3D%2256%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%22.9%22/%3E%3Cpath%20d%3D%22M300%20330%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22/%3E%3Cpath%20d%3D%22M380%20350%20H720%22%20stroke%3D%22%23c9d6e8%22%20stroke-width%3D%221%22%20opacity%3D%22.6%22/%3E%3C/svg%3E"); --hero-size:720px 460px; --hero-repeat:no-repeat; --hero-pos:right 0 top 0;
   --orbit:#bccce3; --planet:#dbe5f2;
   --pass:#1f7a45; --pass-bg:#e3f3ea; --fail:#b42318; --fail-bg:#fbe7e5; --skip:#5f6b78; --skip-bg:#eceff3;
-  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#9aa5b1;
+  --bar-pass:#1f7a45; --bar-fail:#d23a2c; --bar-skip:#647181;
   --display:"Chakra Petch",ui-sans-serif,system-ui,sans-serif;
   --body:"IBM Plex Sans",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
@@ -18,14 +18,14 @@
   --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
   --orbit:#2b3d55; --planet:#1b2a3d;
   --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
-  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}}
+  --bar-pass:#1f7a45; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#070d1a; --surface:#101a2a; --sunk:#0c1524; --line:#22324a;
   --fg:#e4eaf1; --muted:#90a2b8; --accent:#7cc4ff; --accent-ink:#08131f;
   --hero-art:radial-gradient(1px 1px at 18px 24px,#c9d6ea 60%,transparent 61%),radial-gradient(1.5px 1.5px at 120px 80px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 200px 150px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 70px 190px,#c9d6ea 60%,transparent 61%),radial-gradient(2px 2px at 160px 30px,#c9d6ea 60%,transparent 61%),radial-gradient(1px 1px at 230px 210px,#c9d6ea 60%,transparent 61%); --hero-size:240px 240px; --hero-repeat:repeat; --hero-pos:0 0;
   --orbit:#2b3d55; --planet:#1b2a3d;
   --pass:#5fd38c; --pass-bg:#12301f; --fail:#ff8a7d; --fail-bg:#3a1714; --skip:#a7b3c0; --skip-bg:#1d2733;
-  --bar-pass:#2f9e5b; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}
+  --bar-pass:#1f7a45; --bar-fail:#d23a2c; --bar-skip:#6b7886; color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);margin:0}
 div.sky{min-height:100vh;background-color:var(--bg);background-image:linear-gradient(to bottom,transparent 0,transparent 240px,var(--bg) 470px),var(--hero-art);background-size:100% 100%,var(--hero-size);background-repeat:no-repeat,var(--hero-repeat);background-position:0 0,var(--hero-pos)}
@@ -98,7 +98,7 @@ td.bugs a+a{margin-left:8px}
 @media (prefers-reduced-motion:reduce){details.sec>summary::before{transition:none}}
 </style>
 <style>
-:root{--p-blocker:#7a1020;--p-critical:#c4321f;--p-high:#c76a10;--p-medium:#a07a10;--p-low:#3f6fb0;--p-trivial:#6b7886}
+:root{--p-blocker:#7a1020;--p-critical:#c4321f;--p-high:#a7590d;--p-medium:#89680d;--p-low:#3f6fb0;--p-trivial:#6b7886}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}}
 :root[data-theme="dark"]{--p-blocker:#ff8fa3;--p-critical:#ff8a7d;--p-high:#ffb36b;--p-medium:#e9c46a;--p-low:#8fb8ff;--p-trivial:#a7b3c0}
 .filters{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:12px 0;display:grid;gap:10px;border-bottom:1px solid var(--line)}
@@ -875,7 +875,7 @@ details.rep[open]>summary::before{transform:rotate(45deg)}
 </ol>
 <p><strong>Actual result.</strong> The "There is no such order" message flashes on refresh and when switching between windows.</p>
 <p><strong>Expected result.</strong> No unrelated messages appear.</p>
-<p class="att-orig"><strong>Attachments.</strong> Attached to the original report and not published here: screen recording.</p></div></details></section><section class="group" data-group="form" aria-labelledby="g-form"><header><h2 id="g-form">Order form</h2><span class="from">30 reports · found with <a href="mind-map.html">Mind Map and Field Validation</a></span></header><details class="rep" id="ssi-65" data-area="form" data-prio="Blocker" data-stand="1" data-text="ssi-65 order cannot be placed: the &quot;yes&quot; button in the confirmation window does not respond web, order form, step 2   description.  with every field filled in correctly, clicking &quot;order&quot; opens the &quot;do you want to place the order?&quot; window. the &quot;yes&quot; button in it does not respond, so the order is never placed. 
+<p class="att-orig"><strong>Attachments.</strong> Attached to the original report and not published here: screen recording.</p></div></details></section><section class="group" data-group="form" aria-labelledby="g-form"><header><h2 id="g-form">Order form</h2><span class="from">30 reports · found with <a href="mind-map.html">Mind Map</a> and <a href="field-validation.html">Field Validation</a></span></header><details class="rep" id="ssi-65" data-area="form" data-prio="Blocker" data-stand="1" data-text="ssi-65 order cannot be placed: the &quot;yes&quot; button in the confirmation window does not respond web, order form, step 2   description.  with every field filled in correctly, clicking &quot;order&quot; opens the &quot;do you want to place the order?&quot; window. the &quot;yes&quot; button in it does not respond, so the order is never placed. 
   steps to reproduce  
  
  open the home page. 
@@ -2984,7 +2984,7 @@ If you can't make it on time, please contact support: 0101</p>
 .tbar{position:fixed;top:0;left:0;right:0;z-index:20;background:var(--bg);
   border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .18s ease;visibility:hidden}
 .tbar.on{transform:none;visibility:visible}
-.tbar .in{max-width:1080px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;
+.tbar .in{max-width:1080px;margin:0 auto;padding:9px max(16px,env(safe-area-inset-right,0px)) 9px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;
   font:13px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden}
 .tbar a{color:var(--muted);text-decoration:none}
 .tbar a:hover{color:var(--accent)}
