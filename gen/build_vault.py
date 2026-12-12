@@ -21,6 +21,7 @@ GAMES = [  # (slug, game, studio, group)
  ('gambonanza','Gambonanza','Paul Giovannini (Blukulélé)','Other studios'),
  ('perfect-pencil','The Perfect Pencil','Studio Cima','Other studios'),
  ('end-of-abyss','End of Abyss','Section 9 Interactive AB','Other studios'),
+ ('defender-of-the-crown','Defender of the Crown: The Legend Returns','Black Tower Basement','Other studios'),
 ]
 src = (site/'index.html').read_text(encoding='utf-8')
 head_css = src[src.index(':root{'):src.index('.hero{')]
