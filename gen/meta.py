@@ -26,7 +26,12 @@ def description(page, name):
     m = re.search(r"<h1[^>]*>.*?</h1>\s*(?:<[^>]+>\s*)*?<p[^>]*>(.*?)</p>", page, re.S)
     d = text(m.group(1)) if m else ""
     if len(d) > 200:
-        d = d[:200].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+        # prefer whole sentences (up to 260 characters), so a preview does not stop mid-name
+        ends = [m.end() for m in re.finditer(r"[.!?](?=\s|$)", d[:261])]
+        if ends and ends[-1] >= 120:
+            d = d[:ends[-1]]
+        else:
+            d = d[:200].rsplit(" ", 1)[0].rstrip(",;:") + "…"
     return d
 
 
