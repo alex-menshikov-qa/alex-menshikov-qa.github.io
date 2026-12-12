@@ -6,6 +6,7 @@ import html, pathlib, sys
 site = pathlib.Path(sys.argv[1])
 GAMES = [  # (slug, game, studio, group)
  ('wow','World of Warcraft','Blizzard Entertainment','Blizzard Entertainment'),
+ ('wow-forever','World of Warcraft: Forever','Blizzard Entertainment','Blizzard Entertainment'),
  ('overwatch','Overwatch','Blizzard Entertainment','Blizzard Entertainment'),
  ('diablo-2','Diablo II: Resurrected','Blizzard Entertainment','Blizzard Entertainment'),
  ('diablo-immortal','Diablo Immortal','Blizzard Entertainment','Blizzard Entertainment'),
