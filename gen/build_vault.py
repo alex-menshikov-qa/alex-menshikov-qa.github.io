@@ -6,6 +6,7 @@ import html, pathlib, sys
 site = pathlib.Path(sys.argv[1])
 GAMES = [  # (slug, game, studio, group)
  ('wow','World of Warcraft','Blizzard Entertainment','Blizzard Entertainment'),
+ ('wow-forever','World of Warcraft: Forever','Blizzard Entertainment','Blizzard Entertainment'),
  ('overwatch','Overwatch','Blizzard Entertainment','Blizzard Entertainment'),
  ('diablo-2','Diablo II: Resurrected','Blizzard Entertainment','Blizzard Entertainment'),
  ('diablo-immortal','Diablo Immortal','Blizzard Entertainment','Blizzard Entertainment'),
@@ -21,6 +22,7 @@ GAMES = [  # (slug, game, studio, group)
  ('gambonanza','Gambonanza','Paul Giovannini (Blukulélé)','Other studios'),
  ('perfect-pencil','The Perfect Pencil','Studio Cima','Other studios'),
  ('end-of-abyss','End of Abyss','Section 9 Interactive AB','Other studios'),
+ ('defender-of-the-crown','Defender of the Crown: The Legend Returns','Black Tower Basement','Other studios'),
 ]
 src = (site/'index.html').read_text(encoding='utf-8')
 head_css = src[src.index(':root{'):src.index('.hero{')]
