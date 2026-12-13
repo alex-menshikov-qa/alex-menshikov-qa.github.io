@@ -14,7 +14,7 @@ GAMES = [  # (slug, game, studio, group)
  ('dispatch','Dispatch','AdHoc Studio','Other studios'),
  ('aliens-dark-descent','Aliens: Dark Descent','Tindalos Interactive','Other studios'),
  ('rogue-legacy-2','Rogue Legacy 2','Cellar Door Games','Other studios'),
- ('dungeon-drafters','The Dungeon Drafters','Manalith Studios','Other studios'),
+ ('dungeon-drafters','Dungeon Drafters','Manalith Studios','Other studios'),
  ('clawpunk','CLAWPUNK','Kittens in Timespace','Other studios'),
  ('queens-domain',"Queen's Domain",'Freshly Baked Games LLC','Other studios'),
  ('clover-pit','CloverPit','Panik Arcade','Other studios'),
@@ -31,13 +31,18 @@ groups = []
 for g in GAMES:
     if not groups or groups[-1][0] != g[3]: groups.append((g[3], []))
     groups[-1][1].append(g)
+# The placeholder is made only when a screenshot fails to load, so that text-only readers
+# (search engines, link previews, AI viewers) do not see "coming" under every game.
+MISSING = ("var s=this.closest('.shot'),p=document.createElement('span');s.classList.add('missing');"
+           "p.className='ph';p.innerHTML='<b></b>Credits screenshot coming';"
+           "p.firstChild.textContent=s.querySelector('h3').textContent;this.after(p)")
 cards = []
 i = 0
 for name, items in groups:
     tiles = []
     for slug, game, studio, _ in items:
         e = html.escape
-        tiles.append(f'<figure class="shot" data-i="{i}"><button type="button" class="frame" aria-label="Open the credits of {e(game)}"><img src="img/vault/{slug}.jpg" alt="Credits of {e(game)} with my name" loading="lazy" onerror="this.closest(\'.shot\').classList.add(\'missing\')"><span class="ph"><b>{e(game)}</b>Credits screenshot coming</span></button><figcaption><h3>{e(game)}</h3><span>{e(studio)}</span></figcaption></figure>')
+        tiles.append(f'<figure class="shot" data-i="{i}"><button type="button" class="frame" aria-label="Open the credits of {e(game)}"><img src="img/vault/{slug}.jpg" alt="Credits of {e(game)} with my name" loading="lazy" onerror="{MISSING}"></button><figcaption><h3>{e(game)}</h3><span>{e(studio)}</span></figcaption></figure>')
         i += 1
     cards.append(f'<section><h2>{e(name)} <small>{len(items)}</small></h2><div class="gal">{"".join(tiles)}</div></section>')
 page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Vault</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap"><style>
