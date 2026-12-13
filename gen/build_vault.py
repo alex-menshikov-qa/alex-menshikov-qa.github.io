@@ -5,7 +5,7 @@ import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve
 import html, pathlib, sys
 site = pathlib.Path(sys.argv[1])
 GAMES = [  # (slug, game, studio, group)
- ('wow','World of Warcraft','Blizzard Entertainment','Blizzard Entertainment'),
+ ('wow','World of Warcraft: Midnight','Blizzard Entertainment','Blizzard Entertainment'),
  ('wow-forever','World of Warcraft: Forever','Blizzard Entertainment','Blizzard Entertainment'),
  ('overwatch','Overwatch','Blizzard Entertainment','Blizzard Entertainment'),
  ('diablo-2','Diablo II: Resurrected','Blizzard Entertainment','Blizzard Entertainment'),
@@ -15,7 +15,7 @@ GAMES = [  # (slug, game, studio, group)
  ('aliens-dark-descent','Aliens: Dark Descent','Tindalos Interactive','Other studios'),
  ('rogue-legacy-2','Rogue Legacy 2','Cellar Door Games','Other studios'),
  ('dungeon-drafters','Dungeon Drafters','Manalith Studios','Other studios'),
- ('clawpunk','CLAWPUNK','Kittens in Timespace','Other studios'),
+ ('clawpunk','CLAWPUNK','Kittens in Timespace · Translation','Other studios'),
  ('queens-domain',"Queen's Domain",'Freshly Baked Games LLC','Other studios'),
  ('clover-pit','CloverPit','Panik Arcade','Other studios'),
  ('desolus','Desolus','Mark J. Mayers','Other studios'),

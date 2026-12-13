@@ -283,14 +283,14 @@ for s in g:
     panels_html += p
     nz += len(zones)
 genres = [s for s in g if s["title"] not in ("General", "Common WindowsMechanics")]
-lead = ('<p class="lead">A guide for the senior testers on my team: how to write a checklist that walks language testers '
+lead = ('<p class="lead">A guide I wrote as LQA Lead (2021–2022) for the core testers on my team: how to write a checklist that walks language testers '
         'through a game, genre by genre, so that no text is left unseen. The task had passed from hand to hand for months; '
         'I gathered the requirements, drafted the structure, checked it with the team and wrote it.</p>'
         '<p class="privacy" style="font-size:14px;color:var(--muted)">The game examples come from games in open access, not from client projects.</p>')
-page("genre-guide.html", "Genre Checklists Guide", "Genre-specific checklists guide", "Game testing · Guide · 2023",
+page("genre-guide.html", "Genre Checklists Guide", "Genre-specific checklists guide", "Game testing · Guide · Portfolio edition, 2023",
      "Genre-Specific Checklists Guide", lead, tabs_html, panels_html,
      [("genres", len(genres)), ("game areas", nz), ("screenshots", count(g))],
-     "From my guide of 2023, as written then.")
+     "From my guide as written then (LQA Lead, 2021–2022; portfolio edition, 2023).")
 print("genre-guide.html", len(g) + 1, "tabs", nz, "zones", count(g), "screenshots")
 
 # ---------- LQA checklists ----------
