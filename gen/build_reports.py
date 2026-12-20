@@ -151,6 +151,7 @@ CSS = """
 .group>header h2{margin:0}
 .group>header .from{color:var(--muted);font-size:14px}
 details.rep{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;overflow:hidden;scroll-margin-top:170px}
+.group>header h2{scroll-margin-top:190px}
 details.rep[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
 details.rep>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:8px 62px 84px minmax(0,1fr);gap:12px;align-items:baseline;padding:13px 16px}
 details.rep>summary::-webkit-details-marker{display:none}
@@ -230,7 +231,7 @@ body = f'''<body><div class="wrap">
 <nav class="crumbs"><a href="index.html">Alexander Menshikov</a><span>/</span><span>Manual testing</span><span>/</span><span>Bug reports</span></nav>
 <header class="casehead">{ORBITS}<div class="eyebrow">Manual testing · Space Shuttle Inc · 2023</div>
 <h1 style="margin-top:10px">Bug Reports</h1>
-<p class="lead">Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and screenshots retaken on my test stand.</p></header>
+<p class="lead">Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and, where there are any, screenshots retaken on my test stand.</p></header>
 <div class="stats">
   <div class="stat"><b>98</b><span>reports</span></div>
   <div class="stat"><b>{prio_count["Blocker"]}</b><span>blockers</span></div>
@@ -270,7 +271,10 @@ body = f'''<body><div class="wrap">
   var fs=document.getElementById('f-stand'); fs.addEventListener('click',function(){{ st.stand=!st.stand; fs.setAttribute('aria-pressed',st.stand); apply(); }});
   var fo=document.getElementById('f-open'); fo.addEventListener('click',function(){{ var ex=fo.getAttribute('aria-pressed')!=='true';
     cards.forEach(function(c){{ if(!c.hidden)c.open=ex; }}); fo.setAttribute('aria-pressed',ex); fo.textContent=ex?'Collapse all':'Expand all'; }});
-  q.addEventListener('input',function(){{ st.q=q.value.trim().toLowerCase(); apply(); }});
+  // the page shows SSI numbers with a non-breaking hyphen; a copied number must still match
+  function norm(s){{ return s.toLowerCase().replace(/[\\u2010-\\u2015\\u2212]/g,'-').replace(/\\u00a0/g,' '); }}
+  cards.forEach(function(c){{ c.dataset.text=norm(c.dataset.text); }});
+  q.addEventListener('input',function(){{ st.q=norm(q.value.trim()); apply(); }});
   function openHash(){{ var h=(location.hash||'').slice(1); if(!/^ssi-\\d+$/.test(h))return; var c=document.getElementById(h); if(!c)return;
     if(c.hidden){{ st={{area:'',prio:{{}},stand:false,q:''}}; q.value=''; document.querySelectorAll('.fbtn').forEach(function(x){{ if(x.dataset.f==='area')x.setAttribute('aria-pressed',x.dataset.v===''); else if(x.dataset.f==='prio'||x.id==='f-stand')x.setAttribute('aria-pressed',false); }}); apply(); }}
     c.open=true; setTimeout(function(){{ c.scrollIntoView({{block:'start'}}); }},30); }}

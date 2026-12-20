@@ -1,8 +1,10 @@
 # Page generators
 
-The home page and the five case pages (`mind-map`, `field-validation`, `check-list-web`, `check-list-api`, `test-cases-mobile`) are edited by hand. The other pages are built by these scripts. Run them from the repository root, then always finish with `meta.py` and `check_links.py`.
+The home page, the five case pages (`mind-map`, `field-validation`, `check-list-web`, `check-list-api`, `test-cases-mobile`) and `404.html` are edited by hand. The other pages are built by these scripts. Run them from the repository root, then always finish with `meta.py` and `check_links.py`.
 
-Python 3.10+ and two packages: `pip install markdown openpyxl` (`markdown` for `build_reports.py`, `openpyxl` for `build_poker.py` and `extract_guides.py`).
+Python 3.10+ and two packages: `pip install markdown openpyxl` (`markdown` for `build_reports.py`, `openpyxl` for `build_poker.py` and `extract_guides.py`). `extract_guides.py` also needs Pillow (`pip install pillow`) to pull the screenshots out of the xlsx files; building the guides from the ready `gen/guides.json` does not.
+
+The commands below are for Bash (Linux, macOS, Git Bash). In PowerShell use `python` instead of `python3`, and list the pages for `meta.py` explicitly, since PowerShell does not expand `site/*.html` for Python: `python gen/meta.py (Get-ChildItem site -Filter *.html -File).FullName`.
 
 | Page | Command | Source |
 |---|---|---|

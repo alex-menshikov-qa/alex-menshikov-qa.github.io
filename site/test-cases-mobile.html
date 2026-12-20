@@ -81,6 +81,7 @@ details.sec[open]>summary::before{transform:rotate(45deg)}
 details.sec>summary h3{font-size:17px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .chip{font:600 12px var(--mono);padding:3px 9px;border-radius:999px;white-space:nowrap}
+@media (max-width:640px){details.sec>summary{grid-template-columns:auto minmax(0,1fr);row-gap:8px}details.sec>summary .chips{grid-column:2;justify-content:flex-start}}
 .chip.n{background:var(--sunk);color:var(--muted)}
 .chip.fail{background:var(--fail-bg);color:var(--fail)} .chip.skip{background:var(--skip-bg);color:var(--skip)}
 .tbl{overflow-x:auto;border-top:1px solid var(--line)}
@@ -183,12 +184,20 @@ ul.exp li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-it
     document.querySelectorAll('[data-item]').forEach(function(el){ el.hidden = only && !el.hasAttribute('data-bad'); });
     document.querySelectorAll('[data-group]').forEach(function(g){ g.hidden = only && !g.querySelector('[data-item]:not([hidden])'); });
     secs.forEach(function(d){ d.hidden = only && !d.querySelector('[data-item]:not([hidden])'); if(only) d.open = !d.hidden; });
+    sync();
   }
   all.addEventListener('click',function(){filter(false)});
   fail.addEventListener('click',function(){filter(true)});
+  // the button says what a click will do: collapse when every visible section is open
+  function sync(){
+    var vis=secs.filter(function(d){ return !d.hidden; });
+    var allOpen=vis.length>0 && vis.every(function(d){ return d.open; });
+    open.setAttribute('aria-pressed',allOpen); open.textContent = allOpen ? 'Collapse all' : 'Expand all';
+  }
+  secs.forEach(function(d){ d.addEventListener('toggle',sync); });
   open.addEventListener('click',function(){
     var ex = open.getAttribute('aria-pressed')!=='true';
-    secs.forEach(function(d){d.open=ex}); open.setAttribute('aria-pressed',ex); open.textContent = ex ? 'Collapse all' : 'Expand all';
+    secs.forEach(function(d){ if(!d.hidden) d.open=ex; }); sync();
   });
 })();
 </script><!--topbar--><style>
