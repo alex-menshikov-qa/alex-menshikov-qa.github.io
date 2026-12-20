@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Bug Reports</title><!--meta--><meta name="description" content="Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and screenshots retaken on my test stand."><meta property="og:type" content="website"><meta property="og:site_name" content="Alexander Menshikov QA"><meta property="og:title" content="Bug Reports · Alexander Menshikov QA"><meta property="og:description" content="Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and screenshots retaken on my test stand."><meta property="og:image" content="https://alex-menshikov-qa.github.io/thumb.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script src="/egg.js" defer></script><meta property="og:url" content="https://alex-menshikov-qa.github.io/bug-reports.html"><link rel="canonical" href="https://alex-menshikov-qa.github.io/bug-reports.html"><!--/meta--><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap"><style>
+<title>Bug Reports</title><!--meta--><meta name="description" content="Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and, where there are any, screenshots retaken on my test stand."><meta property="og:type" content="website"><meta property="og:site_name" content="Alexander Menshikov QA"><meta property="og:title" content="Bug Reports · Alexander Menshikov QA"><meta property="og:description" content="Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and, where there are any, screenshots retaken on my test stand."><meta property="og:image" content="https://alex-menshikov-qa.github.io/thumb.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><script src="/egg.js" defer></script><meta property="og:url" content="https://alex-menshikov-qa.github.io/bug-reports.html"><link rel="canonical" href="https://alex-menshikov-qa.github.io/bug-reports.html"><!--/meta--><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&display=swap"><style>
 /* Layout: mission dossier. One sky behind the header (day: twin suns, night: stars), one blue taken from the stand; cards only for things you can open. */
 :root{
   --bg:#eef3fa; --surface:#ffffff; --sunk:#e6edf6; --line:#d3dde9;
@@ -82,6 +82,7 @@ details.sec[open]>summary::before{transform:rotate(45deg)}
 details.sec>summary h3{font-size:17px}
 .chips{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .chip{font:600 12px var(--mono);padding:3px 9px;border-radius:999px;white-space:nowrap}
+@media (max-width:640px){details.sec>summary{grid-template-columns:auto minmax(0,1fr);row-gap:8px}details.sec>summary .chips{grid-column:2;justify-content:flex-start}}
 .chip.n{background:var(--sunk);color:var(--muted)}
 .chip.fail{background:var(--fail-bg);color:var(--fail)} .chip.skip{background:var(--skip-bg);color:var(--skip)}
 .tbl{overflow-x:auto;border-top:1px solid var(--line)}
@@ -117,6 +118,7 @@ td.bugs a+a{margin-left:8px}
 .group>header h2{margin:0}
 .group>header .from{color:var(--muted);font-size:14px}
 details.rep{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-bottom:8px;overflow:hidden;scroll-margin-top:170px}
+.group>header h2{scroll-margin-top:190px}
 details.rep[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
 details.rep>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:8px 62px 84px minmax(0,1fr);gap:12px;align-items:baseline;padding:13px 16px}
 details.rep>summary::-webkit-details-marker{display:none}
@@ -152,7 +154,7 @@ details.rep[open]>summary::before{transform:rotate(45deg)}
 <nav class="crumbs"><a href="index.html">Alexander Menshikov</a><span>/</span><span>Manual testing</span><span>/</span><span>Bug reports</span></nav>
 <header class="casehead"><svg class="orbits" viewBox="0 0 300 180" aria-hidden="true"><ellipse cx="170" cy="85" rx="125" ry="48" transform="rotate(-12 170 85)" stroke-width="1"/><ellipse cx="170" cy="85" rx="80" ry="30" transform="rotate(-12 170 85)" stroke-width="1" stroke-dasharray="3 6"/><circle cx="170" cy="85" r="10" fill="var(--planet)"/><circle cx="52" cy="112" r="4" fill="var(--accent)"/></svg><div class="eyebrow">Manual testing · Space Shuttle Inc · 2023</div>
 <h1 style="margin-top:10px">Bug Reports</h1>
-<p class="lead">Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and screenshots retaken on my test stand.</p></header>
+<p class="lead">Every bug I found in the five Space Shuttle Inc cases, with steps to reproduce, expected and actual results, and, where there are any, screenshots retaken on my test stand.</p></header>
 <div class="stats">
   <div class="stat"><b>98</b><span>reports</span></div>
   <div class="stat"><b>2</b><span>blockers</span></div>
@@ -2974,7 +2976,10 @@ If you can't make it on time, please contact support: 0101</p>
   var fs=document.getElementById('f-stand'); fs.addEventListener('click',function(){ st.stand=!st.stand; fs.setAttribute('aria-pressed',st.stand); apply(); });
   var fo=document.getElementById('f-open'); fo.addEventListener('click',function(){ var ex=fo.getAttribute('aria-pressed')!=='true';
     cards.forEach(function(c){ if(!c.hidden)c.open=ex; }); fo.setAttribute('aria-pressed',ex); fo.textContent=ex?'Collapse all':'Expand all'; });
-  q.addEventListener('input',function(){ st.q=q.value.trim().toLowerCase(); apply(); });
+  // the page shows SSI numbers with a non-breaking hyphen; a copied number must still match
+  function norm(s){ return s.toLowerCase().replace(/[\u2010-\u2015\u2212]/g,'-').replace(/\u00a0/g,' '); }
+  cards.forEach(function(c){ c.dataset.text=norm(c.dataset.text); });
+  q.addEventListener('input',function(){ st.q=norm(q.value.trim()); apply(); });
   function openHash(){ var h=(location.hash||'').slice(1); if(!/^ssi-\d+$/.test(h))return; var c=document.getElementById(h); if(!c)return;
     if(c.hidden){ st={area:'',prio:{},stand:false,q:''}; q.value=''; document.querySelectorAll('.fbtn').forEach(function(x){ if(x.dataset.f==='area')x.setAttribute('aria-pressed',x.dataset.v===''); else if(x.dataset.f==='prio'||x.id==='f-stand')x.setAttribute('aria-pressed',false); }); apply(); }
     c.open=true; setTimeout(function(){ c.scrollIntoView({block:'start'}); },30); }

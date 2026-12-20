@@ -84,7 +84,8 @@ def para(s):
     s = (s or "").strip()
     lines = [l.strip() for l in s.split("\n")]
     if lines and all(re.match(r"\d+\.\s", l) for l in lines if l):
-        return "<ol>" + "".join(f"<li>{e(re.sub(r'^\d+\.\s*', '', l))}</li>" for l in lines if l) + "</ol>"
+        items = [e(re.sub(r"^\d+\.\s*", "", l)) for l in lines if l]  # outside the f-string: Python 3.10+
+        return "<ol>" + "".join(f"<li>{x}</li>" for x in items) + "</ol>"
     blocks = [b for b in re.split(r"\n\s*\n", s) if b.strip()]
     return "".join("<p>" + "<br>".join(e(x.strip()) for x in b.split("\n")) + "</p>" for b in blocks)
 
@@ -192,7 +193,10 @@ page = f"""{head}{styles}{extra}</head><body><div class="wrap">
     st.g=b.dataset.v; document.querySelectorAll('.fbtn[data-f="g"]').forEach(function(x){{x.setAttribute('aria-pressed',x===b)}}); apply();}});}});
   document.querySelectorAll('.fbtn[data-f="sev"]').forEach(function(b){{b.addEventListener('click',function(){{
     var v=b.dataset.v; if(st.sev[v]) delete st.sev[v]; else st.sev[v]=1; b.setAttribute('aria-pressed',!!st.sev[v]); apply();}});}});
-  document.getElementById('q').addEventListener('input',function(e){{st.q=e.target.value.trim().toLowerCase(); apply();}});
+  // a typed "#70" finds report 70; a copied non-breaking hyphen matches an ordinary one
+  function norm(s){{ return s.toLowerCase().replace(/[\\u2010-\\u2015\\u2212]/g,'-').replace(/\\u00a0/g,' '); }}
+  cards.forEach(function(c){{ c.dataset.text=norm(c.dataset.text); }});
+  document.getElementById('q').addEventListener('input',function(e){{st.q=norm(e.target.value.trim()).replace(/^#/,''); apply();}});
   var ob=document.getElementById('f-open');
   ob.addEventListener('click',function(){{var on=ob.getAttribute('aria-pressed')!=='true'; ob.setAttribute('aria-pressed',on); ob.textContent=on?'Collapse all':'Expand all';
     cards.forEach(function(c){{if(!c.hidden) c.open=on;}});}});
